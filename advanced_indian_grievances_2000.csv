@@ -1,0 +1,2001 @@
+text,department,intent,severity,location
+Overflowing dustbins in T Nagar,Sanitation,Request,Low,T Nagar
+No water supply in T Nagar,Water,Suggestion,Medium,T Nagar
+Ambulance delay in T Nagar as soon as possible,Health,Suggestion,High,T Nagar
+Power cut for last 1 day in Chennai,Electricity,Request,Low,Chennai
+No water supply in Mumbai,Water,Suggestion,Medium,Mumbai
+Potholes causing accidents in Salem,Roads,Request,Low,Salem
+Drainage issue in Mumbai,Sanitation,Complaint,Low,Mumbai
+Voltage fluctuation in Velachery,Electricity,Suggestion,Low,Velachery
+Dirty drinking water in Anna Nagar,Water,Request,Medium,Anna Nagar
+Potholes causing accidents in Salem as soon as possible,Roads,Request,Low,Salem
+Street lights not working in Velachery urgent,Electricity,Suggestion,Low,Velachery
+Water leakage issue in Anna Nagar,Water,Complaint,Medium,Anna Nagar
+Voltage fluctuation in Delhi,Electricity,Complaint,Low,Delhi
+Road repair needed in Coimbatore,Roads,Complaint,Medium,Coimbatore
+No water supply in Delhi as soon as possible,Water,Suggestion,Medium,Delhi
+Garbage not collected in Madurai,Sanitation,Complaint,Low,Madurai
+Power cut for last 2 hours in T Nagar,Electricity,Complaint,Low,T Nagar
+Road repair needed in T Nagar,Roads,Request,Medium,T Nagar
+Ambulance delay in Mumbai,Health,Complaint,High,Mumbai
+Voltage fluctuation in Delhi,Electricity,Suggestion,Low,Delhi
+Power cut for last 5 hours in Salem,Electricity,Complaint,Low,Salem
+Drainage issue in Coimbatore as soon as possible,Sanitation,Suggestion,Low,Coimbatore
+Drainage issue in Chennai,Sanitation,Complaint,Low,Chennai
+Water leakage issue in T Nagar as soon as possible,Water,Request,Medium,T Nagar
+Potholes causing accidents in Bangalore as soon as possible,Roads,Request,Low,Bangalore
+Overflowing dustbins in T Nagar immediately,Sanitation,Complaint,Low,T Nagar
+Road repair needed in Velachery urgent,Roads,Request,Medium,Velachery
+Street lights not working in Chennai,Electricity,Request,Low,Chennai
+No water supply in Delhi,Water,Suggestion,Medium,Delhi
+No doctor available in Delhi hospital,Health,Complaint,High,Delhi
+Ambulance delay in Velachery,Health,Request,High,Velachery
+Hospital lacks facilities in Salem,Health,Complaint,High,Salem
+No doctor available in Delhi hospital urgent,Health,Complaint,High,Delhi
+Hospital lacks facilities in Delhi,Health,Complaint,High,Delhi
+Water leakage issue in Salem urgent,Water,Suggestion,Medium,Salem
+No doctor available in Chennai hospital,Health,Suggestion,High,Chennai
+Power cut for last 5 hours in Madurai,Electricity,Complaint,Low,Madurai
+Road damaged in Velachery,Roads,Complaint,Medium,Velachery
+Ambulance delay in Delhi immediately,Health,Suggestion,High,Delhi
+Garbage not collected in Salem,Sanitation,Complaint,Low,Salem
+Ambulance delay in Chennai,Health,Suggestion,High,Chennai
+Drainage issue in Velachery immediately,Sanitation,Request,Low,Velachery
+Overflowing dustbins in Mumbai urgent,Sanitation,Complaint,Low,Mumbai
+Road damaged in Bangalore,Roads,Suggestion,Medium,Bangalore
+Garbage not collected in Anna Nagar,Sanitation,Request,Low,Anna Nagar
+Road damaged in T Nagar,Roads,Request,Medium,T Nagar
+Hospital lacks facilities in Coimbatore as soon as possible,Health,Suggestion,High,Coimbatore
+No doctor available in Delhi hospital,Health,Complaint,High,Delhi
+Garbage not collected in Mumbai as soon as possible,Sanitation,Suggestion,Low,Mumbai
+No doctor available in Salem hospital as soon as possible,Health,Request,High,Salem
+Power cut for last 1 day in T Nagar as soon as possible,Electricity,Complaint,Low,T Nagar
+Water leakage issue in Delhi,Water,Complaint,Medium,Delhi
+Dirty drinking water in Bangalore,Water,Suggestion,Medium,Bangalore
+Overflowing dustbins in Madurai,Sanitation,Suggestion,Low,Madurai
+Hospital lacks facilities in Bangalore,Health,Suggestion,High,Bangalore
+Overflowing dustbins in Delhi,Sanitation,Complaint,Low,Delhi
+Water leakage issue in Madurai immediately,Water,Request,Medium,Madurai
+Road damaged in T Nagar immediately,Roads,Complaint,Medium,T Nagar
+Road repair needed in Salem as soon as possible,Roads,Request,Medium,Salem
+Road damaged in Madurai urgent,Roads,Request,Medium,Madurai
+Drainage issue in Chennai urgent,Sanitation,Suggestion,Low,Chennai
+Road repair needed in Coimbatore,Roads,Suggestion,Medium,Coimbatore
+Power cut for last 2 hours in Velachery,Electricity,Request,Low,Velachery
+Drainage issue in Anna Nagar urgent,Sanitation,Suggestion,Low,Anna Nagar
+Overflowing dustbins in Coimbatore as soon as possible,Sanitation,Complaint,Low,Coimbatore
+No doctor available in Anna Nagar hospital as soon as possible,Health,Request,High,Anna Nagar
+Dirty drinking water in Velachery,Water,Suggestion,Medium,Velachery
+Water leakage issue in Delhi as soon as possible,Water,Request,Medium,Delhi
+Ambulance delay in T Nagar immediately,Health,Request,High,T Nagar
+Voltage fluctuation in Madurai urgent,Electricity,Complaint,Low,Madurai
+Ambulance delay in Velachery,Health,Complaint,High,Velachery
+Potholes causing accidents in T Nagar immediately,Roads,Suggestion,Low,T Nagar
+Water leakage issue in Bangalore as soon as possible,Water,Suggestion,Medium,Bangalore
+Garbage not collected in Madurai,Sanitation,Complaint,Low,Madurai
+Road damaged in Anna Nagar,Roads,Suggestion,Medium,Anna Nagar
+Road repair needed in Chennai urgent,Roads,Suggestion,Medium,Chennai
+Road repair needed in Chennai,Roads,Complaint,Medium,Chennai
+Hospital lacks facilities in Delhi as soon as possible,Health,Suggestion,High,Delhi
+Dirty drinking water in Bangalore,Water,Complaint,Medium,Bangalore
+Street lights not working in T Nagar as soon as possible,Electricity,Request,Low,T Nagar
+Road repair needed in Chennai urgent,Roads,Complaint,Medium,Chennai
+Street lights not working in Coimbatore,Electricity,Suggestion,Low,Coimbatore
+No water supply in Mumbai,Water,Complaint,Medium,Mumbai
+Road damaged in Madurai,Roads,Complaint,Medium,Madurai
+Voltage fluctuation in Anna Nagar,Electricity,Request,Low,Anna Nagar
+Road repair needed in Velachery,Roads,Suggestion,Medium,Velachery
+Street lights not working in Chennai immediately,Electricity,Request,Low,Chennai
+No doctor available in Madurai hospital as soon as possible,Health,Suggestion,High,Madurai
+Road damaged in T Nagar,Roads,Suggestion,Medium,T Nagar
+Street lights not working in Chennai as soon as possible,Electricity,Suggestion,Low,Chennai
+Garbage not collected in Salem urgent,Sanitation,Complaint,Low,Salem
+Garbage not collected in Mumbai,Sanitation,Suggestion,Low,Mumbai
+Water leakage issue in Delhi,Water,Request,Medium,Delhi
+Road damaged in Mumbai,Roads,Request,Medium,Mumbai
+Street lights not working in Salem urgent,Electricity,Request,Low,Salem
+Road damaged in Delhi,Roads,Suggestion,Medium,Delhi
+Street lights not working in Salem,Electricity,Suggestion,Low,Salem
+Street lights not working in Bangalore,Electricity,Request,Low,Bangalore
+Overflowing dustbins in Mumbai as soon as possible,Sanitation,Request,Low,Mumbai
+No doctor available in Delhi hospital,Health,Request,High,Delhi
+Hospital lacks facilities in Velachery,Health,Complaint,High,Velachery
+Ambulance delay in Mumbai as soon as possible,Health,Suggestion,High,Mumbai
+Potholes causing accidents in Delhi as soon as possible,Roads,Complaint,Low,Delhi
+Potholes causing accidents in Coimbatore,Roads,Complaint,Low,Coimbatore
+No water supply in Chennai,Water,Request,Medium,Chennai
+Garbage not collected in Bangalore,Sanitation,Complaint,Low,Bangalore
+Road repair needed in Chennai as soon as possible,Roads,Request,Medium,Chennai
+No water supply in Madurai,Water,Complaint,Medium,Madurai
+Garbage not collected in Bangalore,Sanitation,Request,Low,Bangalore
+Garbage not collected in Chennai as soon as possible,Sanitation,Request,Low,Chennai
+Hospital lacks facilities in Anna Nagar,Health,Suggestion,High,Anna Nagar
+Dirty drinking water in Chennai,Water,Suggestion,Medium,Chennai
+No water supply in Anna Nagar,Water,Suggestion,Medium,Anna Nagar
+Power cut for last 1 day in Chennai urgent,Electricity,Request,Low,Chennai
+Potholes causing accidents in Madurai,Roads,Complaint,Low,Madurai
+Hospital lacks facilities in Salem,Health,Complaint,High,Salem
+Dirty drinking water in T Nagar,Water,Suggestion,Medium,T Nagar
+No water supply in Velachery,Water,Complaint,Medium,Velachery
+Road damaged in Bangalore immediately,Roads,Suggestion,Medium,Bangalore
+Hospital lacks facilities in Salem immediately,Health,Request,High,Salem
+No water supply in Velachery urgent,Water,Request,Medium,Velachery
+Road repair needed in Chennai,Roads,Suggestion,Medium,Chennai
+Garbage not collected in Chennai urgent,Sanitation,Complaint,Low,Chennai
+Water leakage issue in Mumbai immediately,Water,Suggestion,Medium,Mumbai
+Street lights not working in Anna Nagar,Electricity,Suggestion,Low,Anna Nagar
+Dirty drinking water in Bangalore,Water,Suggestion,Medium,Bangalore
+Overflowing dustbins in Anna Nagar,Sanitation,Complaint,Low,Anna Nagar
+Voltage fluctuation in Chennai,Electricity,Request,Low,Chennai
+Road damaged in Chennai,Roads,Suggestion,Medium,Chennai
+Overflowing dustbins in Coimbatore,Sanitation,Suggestion,Low,Coimbatore
+Road repair needed in Chennai,Roads,Request,Medium,Chennai
+Road damaged in Bangalore,Roads,Request,Medium,Bangalore
+Potholes causing accidents in Mumbai,Roads,Request,Low,Mumbai
+Ambulance delay in Salem,Health,Request,High,Salem
+Ambulance delay in Delhi as soon as possible,Health,Complaint,High,Delhi
+Water leakage issue in Coimbatore,Water,Suggestion,Medium,Coimbatore
+Street lights not working in Coimbatore urgent,Electricity,Request,Low,Coimbatore
+Street lights not working in Delhi,Electricity,Suggestion,Low,Delhi
+Overflowing dustbins in Mumbai,Sanitation,Request,Low,Mumbai
+Road damaged in Velachery,Roads,Suggestion,Medium,Velachery
+Street lights not working in Delhi,Electricity,Suggestion,Low,Delhi
+Water leakage issue in Mumbai,Water,Suggestion,Medium,Mumbai
+Road damaged in Salem,Roads,Request,Medium,Salem
+Road repair needed in Anna Nagar,Roads,Request,Medium,Anna Nagar
+Road damaged in Madurai as soon as possible,Roads,Suggestion,Medium,Madurai
+Water leakage issue in Anna Nagar,Water,Request,Medium,Anna Nagar
+Garbage not collected in Coimbatore immediately,Sanitation,Suggestion,Low,Coimbatore
+Road damaged in Bangalore immediately,Roads,Suggestion,Medium,Bangalore
+Street lights not working in Mumbai as soon as possible,Electricity,Request,Low,Mumbai
+Drainage issue in Chennai,Sanitation,Suggestion,Low,Chennai
+Overflowing dustbins in Bangalore urgent,Sanitation,Complaint,Low,Bangalore
+Street lights not working in Salem,Electricity,Complaint,Low,Salem
+Voltage fluctuation in Madurai,Electricity,Request,Low,Madurai
+Overflowing dustbins in Velachery,Sanitation,Suggestion,Low,Velachery
+Dirty drinking water in Velachery,Water,Complaint,Medium,Velachery
+Road repair needed in Mumbai,Roads,Complaint,Medium,Mumbai
+Potholes causing accidents in Mumbai immediately,Roads,Complaint,Low,Mumbai
+Voltage fluctuation in Chennai,Electricity,Request,Low,Chennai
+No doctor available in Velachery hospital urgent,Health,Complaint,High,Velachery
+Potholes causing accidents in Anna Nagar,Roads,Request,Low,Anna Nagar
+Drainage issue in Madurai,Sanitation,Complaint,Low,Madurai
+Hospital lacks facilities in T Nagar,Health,Request,High,T Nagar
+Potholes causing accidents in Salem urgent,Roads,Suggestion,Low,Salem
+No water supply in Coimbatore,Water,Complaint,Medium,Coimbatore
+Road repair needed in Anna Nagar,Roads,Request,Medium,Anna Nagar
+Street lights not working in Coimbatore as soon as possible,Electricity,Complaint,Low,Coimbatore
+Garbage not collected in Coimbatore,Sanitation,Request,Low,Coimbatore
+Hospital lacks facilities in Anna Nagar,Health,Request,High,Anna Nagar
+No water supply in Madurai immediately,Water,Suggestion,Medium,Madurai
+Overflowing dustbins in Chennai immediately,Sanitation,Request,Low,Chennai
+No water supply in Bangalore as soon as possible,Water,Request,Medium,Bangalore
+Hospital lacks facilities in Anna Nagar urgent,Health,Complaint,High,Anna Nagar
+Road repair needed in Mumbai urgent,Roads,Suggestion,Medium,Mumbai
+Ambulance delay in T Nagar as soon as possible,Health,Request,High,T Nagar
+Hospital lacks facilities in T Nagar,Health,Complaint,High,T Nagar
+Dirty drinking water in Bangalore,Water,Suggestion,Medium,Bangalore
+Road damaged in Coimbatore,Roads,Request,Medium,Coimbatore
+Road damaged in T Nagar,Roads,Request,Medium,T Nagar
+Potholes causing accidents in Delhi urgent,Roads,Request,Low,Delhi
+Power cut for last 5 hours in Mumbai,Electricity,Suggestion,Low,Mumbai
+No doctor available in Delhi hospital,Health,Request,High,Delhi
+Road repair needed in Salem immediately,Roads,Complaint,Medium,Salem
+Voltage fluctuation in Anna Nagar urgent,Electricity,Complaint,Low,Anna Nagar
+Dirty drinking water in T Nagar as soon as possible,Water,Complaint,Medium,T Nagar
+Water leakage issue in Salem,Water,Request,Medium,Salem
+Overflowing dustbins in Bangalore,Sanitation,Complaint,Low,Bangalore
+Power cut for last 3 days in Velachery immediately,Electricity,Suggestion,Low,Velachery
+Road repair needed in Anna Nagar immediately,Roads,Suggestion,Medium,Anna Nagar
+Overflowing dustbins in T Nagar,Sanitation,Request,Low,T Nagar
+Voltage fluctuation in Chennai,Electricity,Request,Low,Chennai
+Garbage not collected in Salem urgent,Sanitation,Complaint,Low,Salem
+Road repair needed in Bangalore,Roads,Suggestion,Medium,Bangalore
+Garbage not collected in Mumbai,Sanitation,Suggestion,Low,Mumbai
+Street lights not working in T Nagar,Electricity,Request,Low,T Nagar
+Power cut for last 3 days in Mumbai,Electricity,Suggestion,Low,Mumbai
+Road repair needed in Mumbai immediately,Roads,Complaint,Medium,Mumbai
+Potholes causing accidents in Mumbai as soon as possible,Roads,Request,Low,Mumbai
+Garbage not collected in Delhi,Sanitation,Complaint,Low,Delhi
+Hospital lacks facilities in Velachery immediately,Health,Suggestion,High,Velachery
+Road damaged in Salem as soon as possible,Roads,Complaint,Medium,Salem
+Ambulance delay in Anna Nagar,Health,Complaint,High,Anna Nagar
+Road repair needed in Chennai,Roads,Suggestion,Medium,Chennai
+Drainage issue in Anna Nagar,Sanitation,Suggestion,Low,Anna Nagar
+Potholes causing accidents in Bangalore urgent,Roads,Request,Low,Bangalore
+Potholes causing accidents in Mumbai urgent,Roads,Suggestion,Low,Mumbai
+Road damaged in Velachery,Roads,Complaint,Medium,Velachery
+Road repair needed in T Nagar as soon as possible,Roads,Complaint,Medium,T Nagar
+Overflowing dustbins in Delhi,Sanitation,Suggestion,Low,Delhi
+Potholes causing accidents in Madurai,Roads,Suggestion,Low,Madurai
+Ambulance delay in Mumbai immediately,Health,Suggestion,High,Mumbai
+Drainage issue in Velachery,Sanitation,Complaint,Low,Velachery
+No doctor available in Bangalore hospital,Health,Suggestion,High,Bangalore
+Drainage issue in Delhi,Sanitation,Request,Low,Delhi
+Dirty drinking water in Salem,Water,Request,Medium,Salem
+Hospital lacks facilities in Anna Nagar,Health,Suggestion,High,Anna Nagar
+Ambulance delay in Madurai urgent,Health,Complaint,High,Madurai
+Voltage fluctuation in T Nagar,Electricity,Suggestion,Low,T Nagar
+Power cut for last 2 hours in T Nagar,Electricity,Request,Low,T Nagar
+Road repair needed in Madurai urgent,Roads,Request,Medium,Madurai
+Garbage not collected in Anna Nagar,Sanitation,Suggestion,Low,Anna Nagar
+Ambulance delay in Coimbatore as soon as possible,Health,Request,High,Coimbatore
+Street lights not working in Delhi,Electricity,Complaint,Low,Delhi
+Water leakage issue in Chennai,Water,Complaint,Medium,Chennai
+Voltage fluctuation in Coimbatore,Electricity,Request,Low,Coimbatore
+Dirty drinking water in Delhi as soon as possible,Water,Suggestion,Medium,Delhi
+Road repair needed in Madurai immediately,Roads,Request,Medium,Madurai
+Potholes causing accidents in T Nagar as soon as possible,Roads,Request,Low,T Nagar
+Garbage not collected in Anna Nagar,Sanitation,Request,Low,Anna Nagar
+Overflowing dustbins in Madurai immediately,Sanitation,Suggestion,Low,Madurai
+Water leakage issue in Salem immediately,Water,Request,Medium,Salem
+Overflowing dustbins in Coimbatore,Sanitation,Complaint,Low,Coimbatore
+Voltage fluctuation in Bangalore urgent,Electricity,Request,Low,Bangalore
+Potholes causing accidents in T Nagar,Roads,Complaint,Low,T Nagar
+Power cut for last 3 days in Salem,Electricity,Complaint,Low,Salem
+Power cut for last 1 day in Chennai,Electricity,Suggestion,Low,Chennai
+Ambulance delay in Salem,Health,Complaint,High,Salem
+Street lights not working in Mumbai urgent,Electricity,Request,Low,Mumbai
+Water leakage issue in Madurai urgent,Water,Suggestion,Medium,Madurai
+Dirty drinking water in Salem,Water,Suggestion,Medium,Salem
+Potholes causing accidents in Delhi,Roads,Complaint,Low,Delhi
+Hospital lacks facilities in Anna Nagar immediately,Health,Request,High,Anna Nagar
+Dirty drinking water in Chennai,Water,Request,Medium,Chennai
+Water leakage issue in Anna Nagar,Water,Suggestion,Medium,Anna Nagar
+Hospital lacks facilities in Chennai,Health,Suggestion,High,Chennai
+Street lights not working in Salem as soon as possible,Electricity,Request,Low,Salem
+Hospital lacks facilities in Velachery urgent,Health,Request,High,Velachery
+Power cut for last 5 hours in Madurai as soon as possible,Electricity,Complaint,Low,Madurai
+Potholes causing accidents in Salem,Roads,Suggestion,Low,Salem
+Hospital lacks facilities in T Nagar immediately,Health,Suggestion,High,T Nagar
+Street lights not working in Coimbatore,Electricity,Complaint,Low,Coimbatore
+No water supply in Salem,Water,Suggestion,Medium,Salem
+Road damaged in Chennai,Roads,Complaint,Medium,Chennai
+Ambulance delay in Mumbai,Health,Suggestion,High,Mumbai
+Voltage fluctuation in Velachery urgent,Electricity,Complaint,Low,Velachery
+Potholes causing accidents in Bangalore as soon as possible,Roads,Complaint,Low,Bangalore
+Garbage not collected in Anna Nagar,Sanitation,Complaint,Low,Anna Nagar
+Ambulance delay in Salem,Health,Suggestion,High,Salem
+Ambulance delay in Mumbai,Health,Complaint,High,Mumbai
+Hospital lacks facilities in Madurai,Health,Complaint,High,Madurai
+Garbage not collected in Mumbai urgent,Sanitation,Complaint,Low,Mumbai
+Garbage not collected in Anna Nagar as soon as possible,Sanitation,Request,Low,Anna Nagar
+Power cut for last 5 hours in Delhi,Electricity,Request,Low,Delhi
+Overflowing dustbins in T Nagar,Sanitation,Request,Low,T Nagar
+Road damaged in Mumbai,Roads,Complaint,Medium,Mumbai
+Voltage fluctuation in Velachery as soon as possible,Electricity,Request,Low,Velachery
+Power cut for last 1 day in Coimbatore,Electricity,Suggestion,Low,Coimbatore
+Garbage not collected in Salem,Sanitation,Request,Low,Salem
+Potholes causing accidents in Chennai,Roads,Suggestion,Low,Chennai
+Street lights not working in Coimbatore immediately,Electricity,Suggestion,Low,Coimbatore
+Water leakage issue in Chennai,Water,Suggestion,Medium,Chennai
+Power cut for last 1 day in T Nagar urgent,Electricity,Suggestion,Low,T Nagar
+Drainage issue in Chennai as soon as possible,Sanitation,Suggestion,Low,Chennai
+Road damaged in Coimbatore immediately,Roads,Request,Medium,Coimbatore
+No water supply in Chennai,Water,Request,Medium,Chennai
+Power cut for last 2 hours in Anna Nagar,Electricity,Suggestion,Low,Anna Nagar
+Road damaged in Anna Nagar urgent,Roads,Complaint,Medium,Anna Nagar
+Road damaged in T Nagar as soon as possible,Roads,Complaint,Medium,T Nagar
+Garbage not collected in Madurai,Sanitation,Complaint,Low,Madurai
+Road repair needed in Delhi urgent,Roads,Complaint,Medium,Delhi
+Ambulance delay in Delhi,Health,Complaint,High,Delhi
+Ambulance delay in Salem,Health,Complaint,High,Salem
+Street lights not working in Madurai urgent,Electricity,Request,Low,Madurai
+Ambulance delay in Chennai immediately,Health,Suggestion,High,Chennai
+Dirty drinking water in Salem immediately,Water,Request,Medium,Salem
+No doctor available in Mumbai hospital,Health,Request,High,Mumbai
+Ambulance delay in Delhi,Health,Request,High,Delhi
+Power cut for last 1 day in Bangalore urgent,Electricity,Suggestion,Low,Bangalore
+Potholes causing accidents in Anna Nagar,Roads,Complaint,Low,Anna Nagar
+Ambulance delay in T Nagar,Health,Suggestion,High,T Nagar
+Garbage not collected in T Nagar,Sanitation,Suggestion,Low,T Nagar
+Road damaged in T Nagar as soon as possible,Roads,Request,Medium,T Nagar
+Hospital lacks facilities in Chennai,Health,Request,High,Chennai
+No water supply in Anna Nagar,Water,Complaint,Medium,Anna Nagar
+Dirty drinking water in Coimbatore,Water,Request,Medium,Coimbatore
+Power cut for last 5 hours in Chennai,Electricity,Complaint,Low,Chennai
+Hospital lacks facilities in Madurai immediately,Health,Complaint,High,Madurai
+Drainage issue in Coimbatore,Sanitation,Request,Low,Coimbatore
+Hospital lacks facilities in T Nagar,Health,Complaint,High,T Nagar
+No doctor available in Delhi hospital,Health,Suggestion,High,Delhi
+Potholes causing accidents in Anna Nagar as soon as possible,Roads,Complaint,Low,Anna Nagar
+Power cut for last 5 hours in Chennai as soon as possible,Electricity,Complaint,Low,Chennai
+Power cut for last 5 hours in Coimbatore immediately,Electricity,Complaint,Low,Coimbatore
+Voltage fluctuation in Salem as soon as possible,Electricity,Request,Low,Salem
+Ambulance delay in Delhi immediately,Health,Complaint,High,Delhi
+Drainage issue in T Nagar,Sanitation,Complaint,Low,T Nagar
+No doctor available in Mumbai hospital as soon as possible,Health,Request,High,Mumbai
+Voltage fluctuation in Anna Nagar,Electricity,Request,Low,Anna Nagar
+Power cut for last 5 hours in T Nagar,Electricity,Complaint,Low,T Nagar
+Overflowing dustbins in Bangalore as soon as possible,Sanitation,Suggestion,Low,Bangalore
+Power cut for last 2 hours in Salem as soon as possible,Electricity,Request,Low,Salem
+Water leakage issue in Chennai,Water,Complaint,Medium,Chennai
+Road repair needed in Bangalore,Roads,Request,Medium,Bangalore
+Garbage not collected in Chennai urgent,Sanitation,Complaint,Low,Chennai
+Overflowing dustbins in Delhi urgent,Sanitation,Suggestion,Low,Delhi
+Power cut for last 3 days in Coimbatore,Electricity,Complaint,Low,Coimbatore
+Water leakage issue in Mumbai,Water,Suggestion,Medium,Mumbai
+Water leakage issue in Madurai,Water,Complaint,Medium,Madurai
+Hospital lacks facilities in Anna Nagar,Health,Request,High,Anna Nagar
+No doctor available in Anna Nagar hospital urgent,Health,Complaint,High,Anna Nagar
+Road damaged in Chennai urgent,Roads,Request,Medium,Chennai
+Water leakage issue in Madurai,Water,Request,Medium,Madurai
+Voltage fluctuation in Delhi,Electricity,Complaint,Low,Delhi
+Water leakage issue in Salem,Water,Request,Medium,Salem
+Street lights not working in Delhi,Electricity,Complaint,Low,Delhi
+Overflowing dustbins in Coimbatore,Sanitation,Suggestion,Low,Coimbatore
+Hospital lacks facilities in Velachery,Health,Complaint,High,Velachery
+No water supply in Velachery immediately,Water,Suggestion,Medium,Velachery
+Garbage not collected in Salem,Sanitation,Request,Low,Salem
+Ambulance delay in Coimbatore,Health,Complaint,High,Coimbatore
+No doctor available in T Nagar hospital urgent,Health,Suggestion,High,T Nagar
+Drainage issue in Anna Nagar,Sanitation,Complaint,Low,Anna Nagar
+Power cut for last 2 hours in Madurai immediately,Electricity,Request,Low,Madurai
+Road repair needed in T Nagar urgent,Roads,Suggestion,Medium,T Nagar
+Dirty drinking water in Madurai as soon as possible,Water,Suggestion,Medium,Madurai
+Drainage issue in Chennai,Sanitation,Complaint,Low,Chennai
+Road repair needed in Mumbai as soon as possible,Roads,Request,Medium,Mumbai
+No doctor available in Anna Nagar hospital urgent,Health,Request,High,Anna Nagar
+Water leakage issue in Velachery urgent,Water,Request,Medium,Velachery
+Power cut for last 2 hours in Mumbai,Electricity,Request,Low,Mumbai
+Hospital lacks facilities in Mumbai as soon as possible,Health,Complaint,High,Mumbai
+Power cut for last 5 hours in Anna Nagar,Electricity,Suggestion,Low,Anna Nagar
+Street lights not working in Coimbatore,Electricity,Request,Low,Coimbatore
+Hospital lacks facilities in Mumbai,Health,Request,High,Mumbai
+Garbage not collected in Velachery immediately,Sanitation,Request,Low,Velachery
+Dirty drinking water in Mumbai immediately,Water,Suggestion,Medium,Mumbai
+Hospital lacks facilities in Mumbai,Health,Request,High,Mumbai
+Power cut for last 3 days in Anna Nagar,Electricity,Complaint,Low,Anna Nagar
+Potholes causing accidents in Delhi,Roads,Suggestion,Low,Delhi
+Overflowing dustbins in Anna Nagar urgent,Sanitation,Request,Low,Anna Nagar
+Ambulance delay in Anna Nagar,Health,Complaint,High,Anna Nagar
+No water supply in T Nagar,Water,Complaint,Medium,T Nagar
+No doctor available in Madurai hospital urgent,Health,Request,High,Madurai
+Garbage not collected in Velachery as soon as possible,Sanitation,Suggestion,Low,Velachery
+Dirty drinking water in Chennai,Water,Complaint,Medium,Chennai
+Power cut for last 3 days in Salem,Electricity,Complaint,Low,Salem
+Road damaged in Coimbatore,Roads,Complaint,Medium,Coimbatore
+Dirty drinking water in Bangalore as soon as possible,Water,Suggestion,Medium,Bangalore
+Drainage issue in Mumbai,Sanitation,Complaint,Low,Mumbai
+Power cut for last 3 days in Delhi immediately,Electricity,Complaint,Low,Delhi
+Voltage fluctuation in Salem,Electricity,Request,Low,Salem
+Overflowing dustbins in Anna Nagar,Sanitation,Suggestion,Low,Anna Nagar
+Voltage fluctuation in Delhi,Electricity,Request,Low,Delhi
+Road repair needed in Chennai,Roads,Request,Medium,Chennai
+Hospital lacks facilities in Chennai as soon as possible,Health,Suggestion,High,Chennai
+Ambulance delay in Anna Nagar,Health,Request,High,Anna Nagar
+Voltage fluctuation in Velachery,Electricity,Complaint,Low,Velachery
+Water leakage issue in T Nagar urgent,Water,Request,Medium,T Nagar
+Power cut for last 1 day in Bangalore,Electricity,Complaint,Low,Bangalore
+No doctor available in Velachery hospital,Health,Request,High,Velachery
+No doctor available in Velachery hospital urgent,Health,Request,High,Velachery
+Voltage fluctuation in T Nagar,Electricity,Complaint,Low,T Nagar
+No doctor available in Madurai hospital,Health,Request,High,Madurai
+No doctor available in Anna Nagar hospital,Health,Suggestion,High,Anna Nagar
+Water leakage issue in Velachery,Water,Complaint,Medium,Velachery
+Water leakage issue in Bangalore as soon as possible,Water,Complaint,Medium,Bangalore
+Street lights not working in Salem as soon as possible,Electricity,Suggestion,Low,Salem
+No doctor available in Velachery hospital,Health,Request,High,Velachery
+Drainage issue in Salem,Sanitation,Request,Low,Salem
+No doctor available in Delhi hospital,Health,Request,High,Delhi
+Street lights not working in Chennai,Electricity,Request,Low,Chennai
+Overflowing dustbins in Anna Nagar immediately,Sanitation,Request,Low,Anna Nagar
+Garbage not collected in Salem,Sanitation,Complaint,Low,Salem
+Dirty drinking water in Delhi,Water,Request,Medium,Delhi
+Power cut for last 2 hours in Delhi,Electricity,Suggestion,Low,Delhi
+Hospital lacks facilities in Velachery,Health,Complaint,High,Velachery
+Water leakage issue in Chennai,Water,Request,Medium,Chennai
+Street lights not working in Chennai as soon as possible,Electricity,Request,Low,Chennai
+Garbage not collected in Bangalore urgent,Sanitation,Complaint,Low,Bangalore
+Garbage not collected in T Nagar as soon as possible,Sanitation,Request,Low,T Nagar
+Drainage issue in Delhi,Sanitation,Suggestion,Low,Delhi
+Road damaged in Madurai,Roads,Request,Medium,Madurai
+Ambulance delay in Chennai,Health,Complaint,High,Chennai
+Power cut for last 3 days in Bangalore,Electricity,Suggestion,Low,Bangalore
+Drainage issue in Salem urgent,Sanitation,Complaint,Low,Salem
+Voltage fluctuation in Delhi as soon as possible,Electricity,Complaint,Low,Delhi
+Garbage not collected in Salem urgent,Sanitation,Complaint,Low,Salem
+Power cut for last 1 day in Bangalore as soon as possible,Electricity,Request,Low,Bangalore
+No doctor available in Delhi hospital,Health,Request,High,Delhi
+Overflowing dustbins in Mumbai,Sanitation,Request,Low,Mumbai
+Road repair needed in Coimbatore urgent,Roads,Complaint,Medium,Coimbatore
+Voltage fluctuation in Anna Nagar,Electricity,Suggestion,Low,Anna Nagar
+No doctor available in Bangalore hospital,Health,Request,High,Bangalore
+Overflowing dustbins in Chennai,Sanitation,Request,Low,Chennai
+No doctor available in Anna Nagar hospital,Health,Suggestion,High,Anna Nagar
+Potholes causing accidents in Salem,Roads,Suggestion,Low,Salem
+Potholes causing accidents in T Nagar immediately,Roads,Complaint,Low,T Nagar
+Hospital lacks facilities in Chennai,Health,Suggestion,High,Chennai
+Potholes causing accidents in Madurai as soon as possible,Roads,Complaint,Low,Madurai
+Dirty drinking water in Madurai,Water,Request,Medium,Madurai
+Ambulance delay in Mumbai,Health,Suggestion,High,Mumbai
+Water leakage issue in Delhi,Water,Complaint,Medium,Delhi
+Water leakage issue in Bangalore immediately,Water,Suggestion,Medium,Bangalore
+No water supply in Salem,Water,Suggestion,Medium,Salem
+Hospital lacks facilities in Bangalore,Health,Complaint,High,Bangalore
+Road repair needed in Coimbatore urgent,Roads,Request,Medium,Coimbatore
+Power cut for last 2 hours in Madurai,Electricity,Request,Low,Madurai
+Hospital lacks facilities in T Nagar,Health,Request,High,T Nagar
+Street lights not working in Chennai urgent,Electricity,Request,Low,Chennai
+Potholes causing accidents in Salem,Roads,Suggestion,Low,Salem
+Garbage not collected in Mumbai,Sanitation,Suggestion,Low,Mumbai
+No doctor available in Coimbatore hospital urgent,Health,Request,High,Coimbatore
+Overflowing dustbins in Mumbai immediately,Sanitation,Suggestion,Low,Mumbai
+Voltage fluctuation in Coimbatore,Electricity,Suggestion,Low,Coimbatore
+Water leakage issue in Anna Nagar urgent,Water,Request,Medium,Anna Nagar
+Ambulance delay in Velachery immediately,Health,Request,High,Velachery
+Overflowing dustbins in Salem immediately,Sanitation,Request,Low,Salem
+Overflowing dustbins in Coimbatore,Sanitation,Suggestion,Low,Coimbatore
+Power cut for last 2 hours in Madurai immediately,Electricity,Request,Low,Madurai
+Power cut for last 1 day in T Nagar,Electricity,Suggestion,Low,T Nagar
+Street lights not working in Coimbatore as soon as possible,Electricity,Complaint,Low,Coimbatore
+Voltage fluctuation in Mumbai urgent,Electricity,Complaint,Low,Mumbai
+Overflowing dustbins in Chennai as soon as possible,Sanitation,Suggestion,Low,Chennai
+Dirty drinking water in Coimbatore immediately,Water,Complaint,Medium,Coimbatore
+Street lights not working in Chennai as soon as possible,Electricity,Request,Low,Chennai
+Voltage fluctuation in Velachery as soon as possible,Electricity,Complaint,Low,Velachery
+Potholes causing accidents in Velachery as soon as possible,Roads,Request,Low,Velachery
+Road repair needed in Bangalore,Roads,Suggestion,Medium,Bangalore
+No water supply in Bangalore,Water,Request,Medium,Bangalore
+Dirty drinking water in Delhi as soon as possible,Water,Complaint,Medium,Delhi
+Power cut for last 5 hours in Madurai,Electricity,Request,Low,Madurai
+Overflowing dustbins in Mumbai urgent,Sanitation,Suggestion,Low,Mumbai
+Overflowing dustbins in T Nagar as soon as possible,Sanitation,Request,Low,T Nagar
+Street lights not working in T Nagar,Electricity,Complaint,Low,T Nagar
+Water leakage issue in Salem,Water,Request,Medium,Salem
+No water supply in Salem,Water,Request,Medium,Salem
+Dirty drinking water in Anna Nagar urgent,Water,Request,Medium,Anna Nagar
+Potholes causing accidents in Bangalore urgent,Roads,Suggestion,Low,Bangalore
+No doctor available in Chennai hospital urgent,Health,Request,High,Chennai
+Potholes causing accidents in T Nagar,Roads,Complaint,Low,T Nagar
+Hospital lacks facilities in T Nagar urgent,Health,Suggestion,High,T Nagar
+Hospital lacks facilities in T Nagar,Health,Complaint,High,T Nagar
+Garbage not collected in Mumbai,Sanitation,Complaint,Low,Mumbai
+No water supply in Bangalore,Water,Suggestion,Medium,Bangalore
+Dirty drinking water in Anna Nagar,Water,Complaint,Medium,Anna Nagar
+Dirty drinking water in Anna Nagar,Water,Suggestion,Medium,Anna Nagar
+No doctor available in Coimbatore hospital,Health,Complaint,High,Coimbatore
+Street lights not working in Delhi immediately,Electricity,Suggestion,Low,Delhi
+Street lights not working in Chennai urgent,Electricity,Complaint,Low,Chennai
+Dirty drinking water in Anna Nagar,Water,Request,Medium,Anna Nagar
+No doctor available in Madurai hospital,Health,Complaint,High,Madurai
+Dirty drinking water in Bangalore urgent,Water,Suggestion,Medium,Bangalore
+Power cut for last 3 days in Mumbai,Electricity,Suggestion,Low,Mumbai
+Power cut for last 3 days in Mumbai,Electricity,Suggestion,Low,Mumbai
+Power cut for last 1 day in Delhi immediately,Electricity,Suggestion,Low,Delhi
+Road damaged in Anna Nagar as soon as possible,Roads,Complaint,Medium,Anna Nagar
+No doctor available in Salem hospital,Health,Complaint,High,Salem
+Power cut for last 1 day in Anna Nagar,Electricity,Complaint,Low,Anna Nagar
+Dirty drinking water in Coimbatore urgent,Water,Suggestion,Medium,Coimbatore
+No doctor available in Chennai hospital urgent,Health,Request,High,Chennai
+Street lights not working in T Nagar,Electricity,Complaint,Low,T Nagar
+Hospital lacks facilities in Salem,Health,Request,High,Salem
+Ambulance delay in Madurai as soon as possible,Health,Suggestion,High,Madurai
+No doctor available in Delhi hospital,Health,Complaint,High,Delhi
+No water supply in Velachery as soon as possible,Water,Request,Medium,Velachery
+Power cut for last 2 hours in Velachery,Electricity,Suggestion,Low,Velachery
+Drainage issue in Velachery as soon as possible,Sanitation,Request,Low,Velachery
+Hospital lacks facilities in Mumbai urgent,Health,Complaint,High,Mumbai
+Garbage not collected in Chennai immediately,Sanitation,Suggestion,Low,Chennai
+Garbage not collected in Coimbatore,Sanitation,Complaint,Low,Coimbatore
+Potholes causing accidents in Chennai,Roads,Request,Low,Chennai
+Road damaged in Madurai,Roads,Suggestion,Medium,Madurai
+Garbage not collected in Bangalore,Sanitation,Request,Low,Bangalore
+Power cut for last 2 hours in Salem,Electricity,Complaint,Low,Salem
+No doctor available in Delhi hospital as soon as possible,Health,Request,High,Delhi
+Potholes causing accidents in Coimbatore,Roads,Suggestion,Low,Coimbatore
+Garbage not collected in Bangalore,Sanitation,Suggestion,Low,Bangalore
+Dirty drinking water in Mumbai urgent,Water,Request,Medium,Mumbai
+Garbage not collected in Anna Nagar,Sanitation,Request,Low,Anna Nagar
+Power cut for last 1 day in Madurai as soon as possible,Electricity,Suggestion,Low,Madurai
+Potholes causing accidents in Anna Nagar,Roads,Suggestion,Low,Anna Nagar
+No water supply in Delhi,Water,Suggestion,Medium,Delhi
+Overflowing dustbins in Delhi urgent,Sanitation,Request,Low,Delhi
+Ambulance delay in Salem,Health,Complaint,High,Salem
+Drainage issue in Velachery as soon as possible,Sanitation,Complaint,Low,Velachery
+No doctor available in Mumbai hospital,Health,Request,High,Mumbai
+Dirty drinking water in Bangalore as soon as possible,Water,Complaint,Medium,Bangalore
+Voltage fluctuation in Salem,Electricity,Suggestion,Low,Salem
+Road repair needed in T Nagar,Roads,Suggestion,Medium,T Nagar
+Drainage issue in T Nagar immediately,Sanitation,Complaint,Low,T Nagar
+Water leakage issue in Chennai as soon as possible,Water,Request,Medium,Chennai
+No doctor available in Delhi hospital as soon as possible,Health,Request,High,Delhi
+Hospital lacks facilities in Velachery as soon as possible,Health,Complaint,High,Velachery
+Water leakage issue in Anna Nagar immediately,Water,Complaint,Medium,Anna Nagar
+Ambulance delay in Coimbatore,Health,Complaint,High,Coimbatore
+Hospital lacks facilities in Chennai,Health,Request,High,Chennai
+Hospital lacks facilities in Velachery immediately,Health,Suggestion,High,Velachery
+Water leakage issue in Chennai,Water,Request,Medium,Chennai
+Dirty drinking water in Chennai,Water,Complaint,Medium,Chennai
+Hospital lacks facilities in T Nagar immediately,Health,Suggestion,High,T Nagar
+Water leakage issue in Salem,Water,Suggestion,Medium,Salem
+Ambulance delay in Madurai urgent,Health,Request,High,Madurai
+Road damaged in Chennai,Roads,Request,Medium,Chennai
+Drainage issue in T Nagar urgent,Sanitation,Suggestion,Low,T Nagar
+Water leakage issue in T Nagar immediately,Water,Request,Medium,T Nagar
+Overflowing dustbins in Mumbai immediately,Sanitation,Suggestion,Low,Mumbai
+Dirty drinking water in Coimbatore,Water,Complaint,Medium,Coimbatore
+Drainage issue in Chennai urgent,Sanitation,Complaint,Low,Chennai
+Street lights not working in Salem,Electricity,Complaint,Low,Salem
+Voltage fluctuation in Mumbai immediately,Electricity,Request,Low,Mumbai
+Road damaged in Bangalore,Roads,Complaint,Medium,Bangalore
+Power cut for last 2 hours in T Nagar,Electricity,Complaint,Low,T Nagar
+Water leakage issue in Mumbai immediately,Water,Suggestion,Medium,Mumbai
+Hospital lacks facilities in Coimbatore immediately,Health,Suggestion,High,Coimbatore
+No water supply in Chennai,Water,Request,Medium,Chennai
+Road repair needed in Delhi as soon as possible,Roads,Request,Medium,Delhi
+Voltage fluctuation in Salem immediately,Electricity,Complaint,Low,Salem
+Water leakage issue in Chennai,Water,Request,Medium,Chennai
+Street lights not working in Coimbatore,Electricity,Suggestion,Low,Coimbatore
+Street lights not working in T Nagar,Electricity,Request,Low,T Nagar
+Dirty drinking water in Delhi,Water,Request,Medium,Delhi
+Street lights not working in Anna Nagar urgent,Electricity,Complaint,Low,Anna Nagar
+Voltage fluctuation in Salem,Electricity,Request,Low,Salem
+Overflowing dustbins in Anna Nagar urgent,Sanitation,Suggestion,Low,Anna Nagar
+No doctor available in Chennai hospital urgent,Health,Suggestion,High,Chennai
+Road repair needed in Mumbai urgent,Roads,Suggestion,Medium,Mumbai
+Voltage fluctuation in T Nagar immediately,Electricity,Suggestion,Low,T Nagar
+Ambulance delay in Anna Nagar,Health,Request,High,Anna Nagar
+Overflowing dustbins in Anna Nagar,Sanitation,Complaint,Low,Anna Nagar
+Street lights not working in Salem urgent,Electricity,Request,Low,Salem
+Power cut for last 2 hours in Chennai,Electricity,Request,Low,Chennai
+Hospital lacks facilities in Anna Nagar urgent,Health,Request,High,Anna Nagar
+Overflowing dustbins in Bangalore immediately,Sanitation,Complaint,Low,Bangalore
+Potholes causing accidents in Mumbai,Roads,Complaint,Low,Mumbai
+No doctor available in Madurai hospital as soon as possible,Health,Complaint,High,Madurai
+No water supply in Coimbatore urgent,Water,Complaint,Medium,Coimbatore
+Hospital lacks facilities in Chennai as soon as possible,Health,Complaint,High,Chennai
+Street lights not working in T Nagar,Electricity,Complaint,Low,T Nagar
+No doctor available in Chennai hospital,Health,Suggestion,High,Chennai
+Hospital lacks facilities in Coimbatore as soon as possible,Health,Request,High,Coimbatore
+Dirty drinking water in Chennai,Water,Request,Medium,Chennai
+Ambulance delay in Chennai urgent,Health,Complaint,High,Chennai
+Garbage not collected in Mumbai,Sanitation,Suggestion,Low,Mumbai
+No water supply in Madurai urgent,Water,Request,Medium,Madurai
+No doctor available in Delhi hospital urgent,Health,Complaint,High,Delhi
+Drainage issue in Chennai immediately,Sanitation,Suggestion,Low,Chennai
+Water leakage issue in T Nagar,Water,Complaint,Medium,T Nagar
+Garbage not collected in Salem,Sanitation,Suggestion,Low,Salem
+No doctor available in Salem hospital,Health,Request,High,Salem
+Water leakage issue in Velachery,Water,Complaint,Medium,Velachery
+Drainage issue in Mumbai,Sanitation,Request,Low,Mumbai
+Drainage issue in Anna Nagar,Sanitation,Complaint,Low,Anna Nagar
+Water leakage issue in Bangalore,Water,Complaint,Medium,Bangalore
+Road damaged in Salem,Roads,Complaint,Medium,Salem
+Overflowing dustbins in Coimbatore immediately,Sanitation,Complaint,Low,Coimbatore
+Potholes causing accidents in Mumbai immediately,Roads,Request,Low,Mumbai
+Garbage not collected in Madurai,Sanitation,Request,Low,Madurai
+Overflowing dustbins in T Nagar,Sanitation,Complaint,Low,T Nagar
+No doctor available in T Nagar hospital,Health,Request,High,T Nagar
+Garbage not collected in Chennai,Sanitation,Complaint,Low,Chennai
+Power cut for last 5 hours in Bangalore,Electricity,Request,Low,Bangalore
+Water leakage issue in T Nagar,Water,Request,Medium,T Nagar
+Road damaged in Anna Nagar urgent,Roads,Request,Medium,Anna Nagar
+Overflowing dustbins in Bangalore,Sanitation,Complaint,Low,Bangalore
+No water supply in Coimbatore,Water,Request,Medium,Coimbatore
+Water leakage issue in T Nagar urgent,Water,Request,Medium,T Nagar
+Voltage fluctuation in Velachery,Electricity,Complaint,Low,Velachery
+Voltage fluctuation in Coimbatore,Electricity,Complaint,Low,Coimbatore
+Voltage fluctuation in T Nagar as soon as possible,Electricity,Complaint,Low,T Nagar
+Drainage issue in Bangalore as soon as possible,Sanitation,Suggestion,Low,Bangalore
+Drainage issue in Delhi,Sanitation,Suggestion,Low,Delhi
+Ambulance delay in Velachery as soon as possible,Health,Request,High,Velachery
+Overflowing dustbins in T Nagar urgent,Sanitation,Suggestion,Low,T Nagar
+Garbage not collected in Mumbai,Sanitation,Complaint,Low,Mumbai
+Drainage issue in Velachery,Sanitation,Suggestion,Low,Velachery
+Street lights not working in Madurai,Electricity,Complaint,Low,Madurai
+Water leakage issue in Delhi,Water,Complaint,Medium,Delhi
+Hospital lacks facilities in Bangalore immediately,Health,Request,High,Bangalore
+Water leakage issue in Mumbai,Water,Request,Medium,Mumbai
+Voltage fluctuation in Anna Nagar urgent,Electricity,Request,Low,Anna Nagar
+Water leakage issue in Madurai,Water,Complaint,Medium,Madurai
+Drainage issue in Velachery,Sanitation,Complaint,Low,Velachery
+Drainage issue in Bangalore,Sanitation,Suggestion,Low,Bangalore
+No water supply in Velachery,Water,Suggestion,Medium,Velachery
+No water supply in Velachery,Water,Complaint,Medium,Velachery
+Road damaged in Bangalore immediately,Roads,Complaint,Medium,Bangalore
+Overflowing dustbins in Coimbatore,Sanitation,Suggestion,Low,Coimbatore
+Garbage not collected in Velachery urgent,Sanitation,Request,Low,Velachery
+Potholes causing accidents in Salem immediately,Roads,Request,Low,Salem
+Power cut for last 2 hours in Velachery,Electricity,Request,Low,Velachery
+Street lights not working in Bangalore urgent,Electricity,Complaint,Low,Bangalore
+Ambulance delay in Salem urgent,Health,Suggestion,High,Salem
+Potholes causing accidents in Madurai,Roads,Complaint,Low,Madurai
+Road damaged in Bangalore immediately,Roads,Suggestion,Medium,Bangalore
+Hospital lacks facilities in Bangalore,Health,Request,High,Bangalore
+Voltage fluctuation in Bangalore,Electricity,Suggestion,Low,Bangalore
+Overflowing dustbins in Bangalore,Sanitation,Complaint,Low,Bangalore
+No doctor available in T Nagar hospital,Health,Suggestion,High,T Nagar
+Hospital lacks facilities in Madurai,Health,Suggestion,High,Madurai
+Drainage issue in Delhi urgent,Sanitation,Request,Low,Delhi
+Hospital lacks facilities in T Nagar,Health,Suggestion,High,T Nagar
+Power cut for last 2 hours in Madurai immediately,Electricity,Request,Low,Madurai
+Ambulance delay in Delhi,Health,Suggestion,High,Delhi
+Road repair needed in Bangalore,Roads,Complaint,Medium,Bangalore
+Voltage fluctuation in Bangalore,Electricity,Complaint,Low,Bangalore
+Ambulance delay in Coimbatore immediately,Health,Suggestion,High,Coimbatore
+Voltage fluctuation in Coimbatore,Electricity,Suggestion,Low,Coimbatore
+No water supply in Salem urgent,Water,Suggestion,Medium,Salem
+Garbage not collected in Mumbai as soon as possible,Sanitation,Complaint,Low,Mumbai
+Garbage not collected in Delhi immediately,Sanitation,Complaint,Low,Delhi
+Hospital lacks facilities in Delhi,Health,Suggestion,High,Delhi
+Road repair needed in Madurai,Roads,Complaint,Medium,Madurai
+Dirty drinking water in Mumbai as soon as possible,Water,Complaint,Medium,Mumbai
+Water leakage issue in Coimbatore,Water,Request,Medium,Coimbatore
+Drainage issue in Mumbai,Sanitation,Request,Low,Mumbai
+Water leakage issue in T Nagar,Water,Complaint,Medium,T Nagar
+No doctor available in Delhi hospital immediately,Health,Suggestion,High,Delhi
+Voltage fluctuation in Mumbai,Electricity,Suggestion,Low,Mumbai
+Street lights not working in Bangalore,Electricity,Complaint,Low,Bangalore
+Overflowing dustbins in Bangalore urgent,Sanitation,Request,Low,Bangalore
+Ambulance delay in Delhi immediately,Health,Request,High,Delhi
+Drainage issue in Coimbatore,Sanitation,Request,Low,Coimbatore
+Road repair needed in Madurai,Roads,Complaint,Medium,Madurai
+Power cut for last 2 hours in Bangalore,Electricity,Suggestion,Low,Bangalore
+Potholes causing accidents in Chennai immediately,Roads,Complaint,Low,Chennai
+Garbage not collected in Delhi,Sanitation,Request,Low,Delhi
+Road damaged in Madurai,Roads,Suggestion,Medium,Madurai
+Voltage fluctuation in Bangalore,Electricity,Request,Low,Bangalore
+Hospital lacks facilities in Salem immediately,Health,Suggestion,High,Salem
+Voltage fluctuation in Bangalore,Electricity,Complaint,Low,Bangalore
+Dirty drinking water in Bangalore urgent,Water,Suggestion,Medium,Bangalore
+Voltage fluctuation in T Nagar,Electricity,Complaint,Low,T Nagar
+Ambulance delay in Chennai,Health,Suggestion,High,Chennai
+Drainage issue in Bangalore immediately,Sanitation,Request,Low,Bangalore
+Power cut for last 2 hours in Madurai as soon as possible,Electricity,Suggestion,Low,Madurai
+No water supply in Delhi,Water,Complaint,Medium,Delhi
+No water supply in T Nagar,Water,Complaint,Medium,T Nagar
+Potholes causing accidents in Chennai as soon as possible,Roads,Request,Low,Chennai
+Road repair needed in Anna Nagar as soon as possible,Roads,Suggestion,Medium,Anna Nagar
+Potholes causing accidents in Coimbatore as soon as possible,Roads,Request,Low,Coimbatore
+No doctor available in Coimbatore hospital,Health,Complaint,High,Coimbatore
+No doctor available in Chennai hospital,Health,Request,High,Chennai
+Street lights not working in Velachery,Electricity,Suggestion,Low,Velachery
+Garbage not collected in Delhi,Sanitation,Suggestion,Low,Delhi
+Street lights not working in T Nagar immediately,Electricity,Request,Low,T Nagar
+Ambulance delay in Coimbatore,Health,Request,High,Coimbatore
+No water supply in Coimbatore urgent,Water,Suggestion,Medium,Coimbatore
+Street lights not working in T Nagar,Electricity,Complaint,Low,T Nagar
+Garbage not collected in Anna Nagar,Sanitation,Complaint,Low,Anna Nagar
+Hospital lacks facilities in Delhi immediately,Health,Complaint,High,Delhi
+No doctor available in T Nagar hospital,Health,Complaint,High,T Nagar
+Voltage fluctuation in Chennai,Electricity,Request,Low,Chennai
+No water supply in Anna Nagar,Water,Request,Medium,Anna Nagar
+Water leakage issue in Delhi as soon as possible,Water,Complaint,Medium,Delhi
+Street lights not working in Bangalore,Electricity,Suggestion,Low,Bangalore
+Street lights not working in Chennai,Electricity,Request,Low,Chennai
+Ambulance delay in T Nagar,Health,Complaint,High,T Nagar
+Road damaged in Chennai immediately,Roads,Request,Medium,Chennai
+Voltage fluctuation in Salem,Electricity,Complaint,Low,Salem
+Ambulance delay in Salem immediately,Health,Complaint,High,Salem
+Power cut for last 1 day in Mumbai,Electricity,Suggestion,Low,Mumbai
+Water leakage issue in Coimbatore as soon as possible,Water,Suggestion,Medium,Coimbatore
+Street lights not working in Coimbatore urgent,Electricity,Request,Low,Coimbatore
+Overflowing dustbins in Velachery,Sanitation,Suggestion,Low,Velachery
+Power cut for last 1 day in T Nagar as soon as possible,Electricity,Request,Low,T Nagar
+Dirty drinking water in Coimbatore as soon as possible,Water,Complaint,Medium,Coimbatore
+Ambulance delay in Anna Nagar urgent,Health,Complaint,High,Anna Nagar
+Road damaged in Delhi,Roads,Complaint,Medium,Delhi
+No water supply in Bangalore,Water,Complaint,Medium,Bangalore
+Road damaged in Mumbai,Roads,Request,Medium,Mumbai
+Potholes causing accidents in Anna Nagar as soon as possible,Roads,Request,Low,Anna Nagar
+Road repair needed in Chennai,Roads,Complaint,Medium,Chennai
+Drainage issue in Bangalore as soon as possible,Sanitation,Complaint,Low,Bangalore
+Street lights not working in Bangalore as soon as possible,Electricity,Request,Low,Bangalore
+Hospital lacks facilities in T Nagar,Health,Suggestion,High,T Nagar
+Power cut for last 5 hours in Madurai,Electricity,Complaint,Low,Madurai
+Garbage not collected in T Nagar as soon as possible,Sanitation,Suggestion,Low,T Nagar
+Drainage issue in Mumbai as soon as possible,Sanitation,Suggestion,Low,Mumbai
+Overflowing dustbins in Mumbai,Sanitation,Suggestion,Low,Mumbai
+No doctor available in Salem hospital,Health,Request,High,Salem
+No water supply in Velachery as soon as possible,Water,Suggestion,Medium,Velachery
+Hospital lacks facilities in Delhi,Health,Suggestion,High,Delhi
+Voltage fluctuation in Velachery,Electricity,Request,Low,Velachery
+Potholes causing accidents in Salem as soon as possible,Roads,Request,Low,Salem
+Street lights not working in Delhi,Electricity,Complaint,Low,Delhi
+Road repair needed in Coimbatore,Roads,Request,Medium,Coimbatore
+Dirty drinking water in Madurai,Water,Suggestion,Medium,Madurai
+Dirty drinking water in Delhi urgent,Water,Complaint,Medium,Delhi
+Dirty drinking water in Coimbatore,Water,Suggestion,Medium,Coimbatore
+Water leakage issue in Chennai,Water,Request,Medium,Chennai
+Overflowing dustbins in T Nagar,Sanitation,Suggestion,Low,T Nagar
+Garbage not collected in Coimbatore,Sanitation,Suggestion,Low,Coimbatore
+Power cut for last 5 hours in Anna Nagar immediately,Electricity,Complaint,Low,Anna Nagar
+Street lights not working in Chennai,Electricity,Complaint,Low,Chennai
+Potholes causing accidents in Delhi immediately,Roads,Suggestion,Low,Delhi
+Road repair needed in Coimbatore,Roads,Complaint,Medium,Coimbatore
+Dirty drinking water in Salem,Water,Request,Medium,Salem
+Water leakage issue in Chennai,Water,Request,Medium,Chennai
+Potholes causing accidents in Coimbatore,Roads,Suggestion,Low,Coimbatore
+Power cut for last 3 days in Delhi urgent,Electricity,Suggestion,Low,Delhi
+Road repair needed in Chennai,Roads,Request,Medium,Chennai
+Garbage not collected in Madurai,Sanitation,Complaint,Low,Madurai
+Road damaged in Delhi,Roads,Complaint,Medium,Delhi
+Street lights not working in Delhi immediately,Electricity,Request,Low,Delhi
+Power cut for last 3 days in T Nagar urgent,Electricity,Complaint,Low,T Nagar
+Street lights not working in Salem,Electricity,Complaint,Low,Salem
+Garbage not collected in T Nagar,Sanitation,Suggestion,Low,T Nagar
+Garbage not collected in Delhi,Sanitation,Suggestion,Low,Delhi
+Road damaged in Salem urgent,Roads,Complaint,Medium,Salem
+Voltage fluctuation in Chennai urgent,Electricity,Request,Low,Chennai
+Road damaged in Mumbai,Roads,Suggestion,Medium,Mumbai
+Garbage not collected in Mumbai,Sanitation,Request,Low,Mumbai
+Overflowing dustbins in Mumbai urgent,Sanitation,Suggestion,Low,Mumbai
+No water supply in Chennai,Water,Suggestion,Medium,Chennai
+No water supply in Anna Nagar,Water,Complaint,Medium,Anna Nagar
+Water leakage issue in Bangalore,Water,Suggestion,Medium,Bangalore
+No doctor available in Bangalore hospital,Health,Suggestion,High,Bangalore
+Garbage not collected in Bangalore,Sanitation,Suggestion,Low,Bangalore
+No doctor available in Coimbatore hospital,Health,Suggestion,High,Coimbatore
+Drainage issue in Madurai,Sanitation,Request,Low,Madurai
+Water leakage issue in Anna Nagar,Water,Request,Medium,Anna Nagar
+Road repair needed in T Nagar,Roads,Complaint,Medium,T Nagar
+Road repair needed in T Nagar,Roads,Request,Medium,T Nagar
+Potholes causing accidents in Velachery immediately,Roads,Request,Low,Velachery
+Overflowing dustbins in Salem,Sanitation,Suggestion,Low,Salem
+No water supply in Salem,Water,Suggestion,Medium,Salem
+Water leakage issue in Madurai,Water,Complaint,Medium,Madurai
+Power cut for last 3 days in Velachery urgent,Electricity,Suggestion,Low,Velachery
+Garbage not collected in Chennai immediately,Sanitation,Complaint,Low,Chennai
+Potholes causing accidents in Madurai,Roads,Suggestion,Low,Madurai
+Overflowing dustbins in Madurai,Sanitation,Suggestion,Low,Madurai
+Ambulance delay in Mumbai,Health,Complaint,High,Mumbai
+Hospital lacks facilities in Madurai,Health,Complaint,High,Madurai
+Drainage issue in Coimbatore,Sanitation,Complaint,Low,Coimbatore
+Road damaged in Bangalore,Roads,Complaint,Medium,Bangalore
+Drainage issue in Mumbai immediately,Sanitation,Complaint,Low,Mumbai
+Drainage issue in T Nagar immediately,Sanitation,Suggestion,Low,T Nagar
+Hospital lacks facilities in Mumbai immediately,Health,Complaint,High,Mumbai
+Dirty drinking water in Mumbai,Water,Complaint,Medium,Mumbai
+Power cut for last 2 hours in Coimbatore,Electricity,Request,Low,Coimbatore
+No doctor available in Chennai hospital,Health,Suggestion,High,Chennai
+No doctor available in Mumbai hospital,Health,Request,High,Mumbai
+Street lights not working in Coimbatore urgent,Electricity,Request,Low,Coimbatore
+Voltage fluctuation in T Nagar,Electricity,Suggestion,Low,T Nagar
+No doctor available in Velachery hospital,Health,Request,High,Velachery
+Water leakage issue in Delhi,Water,Complaint,Medium,Delhi
+Power cut for last 1 day in Anna Nagar immediately,Electricity,Complaint,Low,Anna Nagar
+Overflowing dustbins in Bangalore,Sanitation,Complaint,Low,Bangalore
+Power cut for last 3 days in Velachery immediately,Electricity,Complaint,Low,Velachery
+Voltage fluctuation in Delhi urgent,Electricity,Complaint,Low,Delhi
+Water leakage issue in T Nagar,Water,Complaint,Medium,T Nagar
+Voltage fluctuation in Coimbatore,Electricity,Complaint,Low,Coimbatore
+No water supply in Bangalore,Water,Suggestion,Medium,Bangalore
+Power cut for last 5 hours in Velachery urgent,Electricity,Request,Low,Velachery
+No doctor available in Mumbai hospital,Health,Suggestion,High,Mumbai
+Overflowing dustbins in Chennai as soon as possible,Sanitation,Complaint,Low,Chennai
+Street lights not working in Velachery,Electricity,Complaint,Low,Velachery
+Road repair needed in Mumbai,Roads,Suggestion,Medium,Mumbai
+Drainage issue in Bangalore,Sanitation,Suggestion,Low,Bangalore
+Ambulance delay in Delhi,Health,Request,High,Delhi
+Road repair needed in Chennai,Roads,Suggestion,Medium,Chennai
+Power cut for last 1 day in Bangalore as soon as possible,Electricity,Complaint,Low,Bangalore
+Power cut for last 1 day in Madurai,Electricity,Request,Low,Madurai
+Overflowing dustbins in Bangalore,Sanitation,Suggestion,Low,Bangalore
+Road repair needed in Bangalore,Roads,Complaint,Medium,Bangalore
+Power cut for last 1 day in Anna Nagar immediately,Electricity,Suggestion,Low,Anna Nagar
+Road damaged in T Nagar,Roads,Request,Medium,T Nagar
+No doctor available in Anna Nagar hospital as soon as possible,Health,Suggestion,High,Anna Nagar
+No water supply in Anna Nagar urgent,Water,Suggestion,Medium,Anna Nagar
+Water leakage issue in Velachery,Water,Suggestion,Medium,Velachery
+No water supply in Bangalore,Water,Suggestion,Medium,Bangalore
+Hospital lacks facilities in Madurai as soon as possible,Health,Suggestion,High,Madurai
+Hospital lacks facilities in Mumbai immediately,Health,Request,High,Mumbai
+Road damaged in Chennai,Roads,Suggestion,Medium,Chennai
+No water supply in Mumbai,Water,Complaint,Medium,Mumbai
+No doctor available in Anna Nagar hospital,Health,Complaint,High,Anna Nagar
+Road repair needed in T Nagar immediately,Roads,Complaint,Medium,T Nagar
+No doctor available in Delhi hospital,Health,Complaint,High,Delhi
+Garbage not collected in Mumbai as soon as possible,Sanitation,Suggestion,Low,Mumbai
+Power cut for last 3 days in T Nagar,Electricity,Request,Low,T Nagar
+Road repair needed in Velachery immediately,Roads,Suggestion,Medium,Velachery
+Potholes causing accidents in Chennai urgent,Roads,Request,Low,Chennai
+Dirty drinking water in Velachery immediately,Water,Complaint,Medium,Velachery
+Hospital lacks facilities in Velachery as soon as possible,Health,Request,High,Velachery
+No doctor available in T Nagar hospital,Health,Request,High,T Nagar
+No water supply in Chennai urgent,Water,Suggestion,Medium,Chennai
+Overflowing dustbins in Bangalore,Sanitation,Suggestion,Low,Bangalore
+Ambulance delay in Mumbai immediately,Health,Request,High,Mumbai
+Hospital lacks facilities in Salem as soon as possible,Health,Request,High,Salem
+Ambulance delay in Coimbatore,Health,Suggestion,High,Coimbatore
+Overflowing dustbins in Anna Nagar,Sanitation,Suggestion,Low,Anna Nagar
+Road damaged in Bangalore as soon as possible,Roads,Complaint,Medium,Bangalore
+Potholes causing accidents in Delhi urgent,Roads,Request,Low,Delhi
+Drainage issue in Coimbatore,Sanitation,Request,Low,Coimbatore
+Potholes causing accidents in Coimbatore,Roads,Request,Low,Coimbatore
+Road damaged in Anna Nagar,Roads,Suggestion,Medium,Anna Nagar
+Power cut for last 3 days in Mumbai as soon as possible,Electricity,Complaint,Low,Mumbai
+No water supply in T Nagar urgent,Water,Suggestion,Medium,T Nagar
+Garbage not collected in Salem urgent,Sanitation,Suggestion,Low,Salem
+Ambulance delay in Madurai urgent,Health,Suggestion,High,Madurai
+No doctor available in Chennai hospital,Health,Request,High,Chennai
+No doctor available in T Nagar hospital,Health,Suggestion,High,T Nagar
+Drainage issue in Bangalore,Sanitation,Complaint,Low,Bangalore
+Power cut for last 2 hours in Salem,Electricity,Request,Low,Salem
+No water supply in T Nagar,Water,Suggestion,Medium,T Nagar
+Drainage issue in Madurai urgent,Sanitation,Suggestion,Low,Madurai
+Hospital lacks facilities in Delhi urgent,Health,Complaint,High,Delhi
+Drainage issue in Velachery,Sanitation,Request,Low,Velachery
+No water supply in Coimbatore,Water,Complaint,Medium,Coimbatore
+Hospital lacks facilities in Mumbai,Health,Complaint,High,Mumbai
+Power cut for last 3 days in T Nagar as soon as possible,Electricity,Complaint,Low,T Nagar
+Voltage fluctuation in Delhi,Electricity,Suggestion,Low,Delhi
+Drainage issue in Anna Nagar,Sanitation,Suggestion,Low,Anna Nagar
+No water supply in Delhi urgent,Water,Suggestion,Medium,Delhi
+Road damaged in Bangalore immediately,Roads,Request,Medium,Bangalore
+Dirty drinking water in Mumbai,Water,Complaint,Medium,Mumbai
+Water leakage issue in Mumbai,Water,Suggestion,Medium,Mumbai
+Road damaged in Salem urgent,Roads,Request,Medium,Salem
+Hospital lacks facilities in Coimbatore,Health,Complaint,High,Coimbatore
+Dirty drinking water in T Nagar,Water,Request,Medium,T Nagar
+Potholes causing accidents in T Nagar,Roads,Request,Low,T Nagar
+Ambulance delay in Mumbai,Health,Request,High,Mumbai
+Hospital lacks facilities in Velachery,Health,Complaint,High,Velachery
+Power cut for last 5 hours in Mumbai urgent,Electricity,Complaint,Low,Mumbai
+Drainage issue in Chennai as soon as possible,Sanitation,Request,Low,Chennai
+Water leakage issue in Bangalore immediately,Water,Complaint,Medium,Bangalore
+Water leakage issue in Mumbai as soon as possible,Water,Complaint,Medium,Mumbai
+Overflowing dustbins in T Nagar as soon as possible,Sanitation,Request,Low,T Nagar
+Ambulance delay in Coimbatore,Health,Request,High,Coimbatore
+Power cut for last 1 day in Chennai immediately,Electricity,Complaint,Low,Chennai
+Potholes causing accidents in Velachery as soon as possible,Roads,Request,Low,Velachery
+Garbage not collected in Chennai,Sanitation,Request,Low,Chennai
+Drainage issue in Salem,Sanitation,Request,Low,Salem
+Garbage not collected in T Nagar,Sanitation,Complaint,Low,T Nagar
+Garbage not collected in Mumbai immediately,Sanitation,Request,Low,Mumbai
+Hospital lacks facilities in Madurai immediately,Health,Request,High,Madurai
+Hospital lacks facilities in Delhi immediately,Health,Suggestion,High,Delhi
+Hospital lacks facilities in Salem urgent,Health,Complaint,High,Salem
+Ambulance delay in Anna Nagar,Health,Complaint,High,Anna Nagar
+Road damaged in Velachery,Roads,Suggestion,Medium,Velachery
+Road damaged in Bangalore immediately,Roads,Request,Medium,Bangalore
+Road repair needed in Bangalore,Roads,Complaint,Medium,Bangalore
+Ambulance delay in Mumbai,Health,Suggestion,High,Mumbai
+Street lights not working in Bangalore urgent,Electricity,Suggestion,Low,Bangalore
+Power cut for last 2 hours in Delhi urgent,Electricity,Suggestion,Low,Delhi
+Hospital lacks facilities in T Nagar as soon as possible,Health,Complaint,High,T Nagar
+Overflowing dustbins in Chennai immediately,Sanitation,Request,Low,Chennai
+Hospital lacks facilities in Salem immediately,Health,Suggestion,High,Salem
+No doctor available in Delhi hospital as soon as possible,Health,Suggestion,High,Delhi
+Street lights not working in Madurai,Electricity,Suggestion,Low,Madurai
+Garbage not collected in Coimbatore immediately,Sanitation,Suggestion,Low,Coimbatore
+Drainage issue in Delhi as soon as possible,Sanitation,Complaint,Low,Delhi
+Road repair needed in T Nagar urgent,Roads,Complaint,Medium,T Nagar
+Power cut for last 5 hours in Coimbatore,Electricity,Request,Low,Coimbatore
+Overflowing dustbins in Bangalore urgent,Sanitation,Request,Low,Bangalore
+Dirty drinking water in Salem urgent,Water,Complaint,Medium,Salem
+Overflowing dustbins in Chennai,Sanitation,Suggestion,Low,Chennai
+Road repair needed in Madurai as soon as possible,Roads,Complaint,Medium,Madurai
+Overflowing dustbins in Bangalore urgent,Sanitation,Request,Low,Bangalore
+Overflowing dustbins in Delhi urgent,Sanitation,Complaint,Low,Delhi
+Power cut for last 1 day in Mumbai urgent,Electricity,Suggestion,Low,Mumbai
+Road repair needed in Bangalore immediately,Roads,Complaint,Medium,Bangalore
+No doctor available in Mumbai hospital,Health,Complaint,High,Mumbai
+Drainage issue in Chennai,Sanitation,Complaint,Low,Chennai
+Overflowing dustbins in Bangalore urgent,Sanitation,Suggestion,Low,Bangalore
+Water leakage issue in Salem,Water,Request,Medium,Salem
+Drainage issue in Coimbatore as soon as possible,Sanitation,Suggestion,Low,Coimbatore
+Overflowing dustbins in Anna Nagar urgent,Sanitation,Request,Low,Anna Nagar
+Water leakage issue in T Nagar,Water,Suggestion,Medium,T Nagar
+Road damaged in Chennai,Roads,Request,Medium,Chennai
+No water supply in Anna Nagar immediately,Water,Complaint,Medium,Anna Nagar
+Garbage not collected in Madurai,Sanitation,Suggestion,Low,Madurai
+Voltage fluctuation in Coimbatore immediately,Electricity,Suggestion,Low,Coimbatore
+Garbage not collected in Salem,Sanitation,Suggestion,Low,Salem
+Power cut for last 5 hours in Mumbai immediately,Electricity,Request,Low,Mumbai
+Road repair needed in Bangalore,Roads,Suggestion,Medium,Bangalore
+Water leakage issue in Chennai,Water,Complaint,Medium,Chennai
+No doctor available in Coimbatore hospital,Health,Complaint,High,Coimbatore
+No doctor available in Coimbatore hospital as soon as possible,Health,Request,High,Coimbatore
+Hospital lacks facilities in T Nagar immediately,Health,Complaint,High,T Nagar
+Water leakage issue in Bangalore as soon as possible,Water,Complaint,Medium,Bangalore
+Drainage issue in Salem,Sanitation,Suggestion,Low,Salem
+Dirty drinking water in Bangalore,Water,Suggestion,Medium,Bangalore
+No water supply in Bangalore,Water,Complaint,Medium,Bangalore
+Hospital lacks facilities in Velachery urgent,Health,Request,High,Velachery
+Water leakage issue in Salem,Water,Complaint,Medium,Salem
+Power cut for last 3 days in Mumbai urgent,Electricity,Suggestion,Low,Mumbai
+Garbage not collected in Salem urgent,Sanitation,Request,Low,Salem
+No water supply in Chennai urgent,Water,Request,Medium,Chennai
+Road damaged in Chennai,Roads,Suggestion,Medium,Chennai
+Water leakage issue in Coimbatore as soon as possible,Water,Request,Medium,Coimbatore
+Overflowing dustbins in T Nagar,Sanitation,Complaint,Low,T Nagar
+Hospital lacks facilities in Coimbatore,Health,Complaint,High,Coimbatore
+Power cut for last 2 hours in Madurai,Electricity,Complaint,Low,Madurai
+Overflowing dustbins in Bangalore immediately,Sanitation,Suggestion,Low,Bangalore
+Power cut for last 5 hours in Velachery,Electricity,Request,Low,Velachery
+Water leakage issue in Chennai,Water,Suggestion,Medium,Chennai
+Overflowing dustbins in Coimbatore urgent,Sanitation,Complaint,Low,Coimbatore
+Water leakage issue in Chennai urgent,Water,Suggestion,Medium,Chennai
+Drainage issue in Coimbatore,Sanitation,Request,Low,Coimbatore
+Water leakage issue in Anna Nagar,Water,Suggestion,Medium,Anna Nagar
+Potholes causing accidents in Bangalore as soon as possible,Roads,Suggestion,Low,Bangalore
+Drainage issue in Delhi urgent,Sanitation,Complaint,Low,Delhi
+Power cut for last 5 hours in Anna Nagar,Electricity,Complaint,Low,Anna Nagar
+Voltage fluctuation in Anna Nagar,Electricity,Suggestion,Low,Anna Nagar
+Ambulance delay in T Nagar urgent,Health,Complaint,High,T Nagar
+Water leakage issue in Delhi,Water,Request,Medium,Delhi
+Hospital lacks facilities in Salem,Health,Suggestion,High,Salem
+No water supply in Madurai,Water,Complaint,Medium,Madurai
+Potholes causing accidents in Coimbatore immediately,Roads,Suggestion,Low,Coimbatore
+Water leakage issue in T Nagar immediately,Water,Request,Medium,T Nagar
+Street lights not working in Mumbai,Electricity,Request,Low,Mumbai
+Overflowing dustbins in Madurai,Sanitation,Request,Low,Madurai
+Power cut for last 1 day in T Nagar,Electricity,Complaint,Low,T Nagar
+Garbage not collected in Velachery urgent,Sanitation,Complaint,Low,Velachery
+Voltage fluctuation in Chennai,Electricity,Request,Low,Chennai
+Dirty drinking water in Chennai,Water,Request,Medium,Chennai
+No doctor available in Coimbatore hospital,Health,Request,High,Coimbatore
+Road damaged in Anna Nagar urgent,Roads,Complaint,Medium,Anna Nagar
+No doctor available in Salem hospital,Health,Request,High,Salem
+No water supply in Bangalore,Water,Request,Medium,Bangalore
+Dirty drinking water in Madurai,Water,Suggestion,Medium,Madurai
+Garbage not collected in Mumbai urgent,Sanitation,Request,Low,Mumbai
+Overflowing dustbins in Coimbatore as soon as possible,Sanitation,Suggestion,Low,Coimbatore
+Hospital lacks facilities in T Nagar urgent,Health,Request,High,T Nagar
+Ambulance delay in Salem,Health,Suggestion,High,Salem
+Dirty drinking water in Chennai,Water,Complaint,Medium,Chennai
+Ambulance delay in Velachery,Health,Suggestion,High,Velachery
+No water supply in Delhi urgent,Water,Suggestion,Medium,Delhi
+Voltage fluctuation in Coimbatore,Electricity,Request,Low,Coimbatore
+Hospital lacks facilities in Salem,Health,Request,High,Salem
+Hospital lacks facilities in Anna Nagar,Health,Complaint,High,Anna Nagar
+Road damaged in Anna Nagar,Roads,Suggestion,Medium,Anna Nagar
+Water leakage issue in Chennai,Water,Complaint,Medium,Chennai
+Dirty drinking water in Velachery as soon as possible,Water,Suggestion,Medium,Velachery
+No water supply in Salem,Water,Request,Medium,Salem
+Road damaged in Chennai immediately,Roads,Suggestion,Medium,Chennai
+No water supply in Bangalore as soon as possible,Water,Request,Medium,Bangalore
+Road repair needed in Mumbai,Roads,Suggestion,Medium,Mumbai
+Road damaged in Chennai,Roads,Request,Medium,Chennai
+Potholes causing accidents in Delhi,Roads,Complaint,Low,Delhi
+Garbage not collected in Salem,Sanitation,Complaint,Low,Salem
+Power cut for last 3 days in Coimbatore,Electricity,Suggestion,Low,Coimbatore
+Overflowing dustbins in Anna Nagar urgent,Sanitation,Complaint,Low,Anna Nagar
+No water supply in Coimbatore as soon as possible,Water,Complaint,Medium,Coimbatore
+Voltage fluctuation in Mumbai,Electricity,Complaint,Low,Mumbai
+Dirty drinking water in Delhi,Water,Complaint,Medium,Delhi
+Overflowing dustbins in Delhi urgent,Sanitation,Suggestion,Low,Delhi
+Drainage issue in Mumbai as soon as possible,Sanitation,Complaint,Low,Mumbai
+No doctor available in Delhi hospital,Health,Request,High,Delhi
+No water supply in Delhi immediately,Water,Request,Medium,Delhi
+Power cut for last 2 hours in Madurai,Electricity,Request,Low,Madurai
+Hospital lacks facilities in T Nagar,Health,Suggestion,High,T Nagar
+Power cut for last 1 day in Coimbatore as soon as possible,Electricity,Complaint,Low,Coimbatore
+Voltage fluctuation in T Nagar,Electricity,Complaint,Low,T Nagar
+No doctor available in T Nagar hospital,Health,Request,High,T Nagar
+Voltage fluctuation in Mumbai immediately,Electricity,Request,Low,Mumbai
+Garbage not collected in Coimbatore,Sanitation,Request,Low,Coimbatore
+Power cut for last 5 hours in Velachery,Electricity,Complaint,Low,Velachery
+Road repair needed in Chennai urgent,Roads,Complaint,Medium,Chennai
+No doctor available in T Nagar hospital as soon as possible,Health,Suggestion,High,T Nagar
+Dirty drinking water in Velachery urgent,Water,Suggestion,Medium,Velachery
+Ambulance delay in Bangalore as soon as possible,Health,Suggestion,High,Bangalore
+Road damaged in Chennai immediately,Roads,Suggestion,Medium,Chennai
+Power cut for last 5 hours in Delhi,Electricity,Request,Low,Delhi
+Drainage issue in Delhi,Sanitation,Request,Low,Delhi
+Overflowing dustbins in Coimbatore as soon as possible,Sanitation,Suggestion,Low,Coimbatore
+No doctor available in Mumbai hospital,Health,Complaint,High,Mumbai
+Hospital lacks facilities in Salem,Health,Suggestion,High,Salem
+No water supply in Anna Nagar,Water,Suggestion,Medium,Anna Nagar
+Potholes causing accidents in T Nagar as soon as possible,Roads,Suggestion,Low,T Nagar
+Power cut for last 2 hours in Anna Nagar as soon as possible,Electricity,Suggestion,Low,Anna Nagar
+Drainage issue in Coimbatore,Sanitation,Complaint,Low,Coimbatore
+No doctor available in Coimbatore hospital urgent,Health,Request,High,Coimbatore
+Road damaged in Salem,Roads,Suggestion,Medium,Salem
+Garbage not collected in Bangalore as soon as possible,Sanitation,Complaint,Low,Bangalore
+Road damaged in Salem,Roads,Complaint,Medium,Salem
+Overflowing dustbins in Coimbatore,Sanitation,Request,Low,Coimbatore
+Street lights not working in Bangalore,Electricity,Request,Low,Bangalore
+Hospital lacks facilities in Coimbatore immediately,Health,Request,High,Coimbatore
+No water supply in Madurai,Water,Request,Medium,Madurai
+Road damaged in Madurai,Roads,Request,Medium,Madurai
+No water supply in Velachery urgent,Water,Complaint,Medium,Velachery
+Potholes causing accidents in Salem,Roads,Suggestion,Low,Salem
+Road repair needed in Salem,Roads,Suggestion,Medium,Salem
+No doctor available in Madurai hospital as soon as possible,Health,Suggestion,High,Madurai
+Overflowing dustbins in Chennai,Sanitation,Complaint,Low,Chennai
+Ambulance delay in Anna Nagar,Health,Suggestion,High,Anna Nagar
+Street lights not working in T Nagar,Electricity,Complaint,Low,T Nagar
+Road damaged in T Nagar as soon as possible,Roads,Request,Medium,T Nagar
+No water supply in Chennai,Water,Suggestion,Medium,Chennai
+Voltage fluctuation in Velachery urgent,Electricity,Suggestion,Low,Velachery
+Power cut for last 1 day in Bangalore as soon as possible,Electricity,Complaint,Low,Bangalore
+Garbage not collected in Velachery,Sanitation,Request,Low,Velachery
+Street lights not working in Coimbatore,Electricity,Complaint,Low,Coimbatore
+Water leakage issue in Bangalore urgent,Water,Request,Medium,Bangalore
+Ambulance delay in T Nagar,Health,Complaint,High,T Nagar
+Road repair needed in Madurai,Roads,Complaint,Medium,Madurai
+No water supply in Velachery immediately,Water,Suggestion,Medium,Velachery
+Voltage fluctuation in Mumbai as soon as possible,Electricity,Request,Low,Mumbai
+Hospital lacks facilities in Delhi,Health,Complaint,High,Delhi
+Overflowing dustbins in Mumbai urgent,Sanitation,Suggestion,Low,Mumbai
+Power cut for last 3 days in T Nagar,Electricity,Request,Low,T Nagar
+No water supply in Bangalore,Water,Request,Medium,Bangalore
+Potholes causing accidents in Velachery,Roads,Complaint,Low,Velachery
+Voltage fluctuation in Madurai,Electricity,Request,Low,Madurai
+Potholes causing accidents in Velachery urgent,Roads,Complaint,Low,Velachery
+Potholes causing accidents in Velachery,Roads,Complaint,Low,Velachery
+Dirty drinking water in Bangalore as soon as possible,Water,Request,Medium,Bangalore
+Ambulance delay in Chennai,Health,Request,High,Chennai
+Road repair needed in Mumbai,Roads,Suggestion,Medium,Mumbai
+No doctor available in Delhi hospital,Health,Request,High,Delhi
+Voltage fluctuation in Velachery urgent,Electricity,Suggestion,Low,Velachery
+Drainage issue in Coimbatore immediately,Sanitation,Request,Low,Coimbatore
+Drainage issue in Mumbai,Sanitation,Complaint,Low,Mumbai
+Voltage fluctuation in Anna Nagar,Electricity,Suggestion,Low,Anna Nagar
+Drainage issue in Mumbai,Sanitation,Request,Low,Mumbai
+Power cut for last 5 hours in Mumbai,Electricity,Suggestion,Low,Mumbai
+Road repair needed in Velachery,Roads,Complaint,Medium,Velachery
+Ambulance delay in Salem,Health,Suggestion,High,Salem
+Water leakage issue in Coimbatore,Water,Request,Medium,Coimbatore
+Street lights not working in Coimbatore as soon as possible,Electricity,Suggestion,Low,Coimbatore
+Power cut for last 5 hours in Delhi,Electricity,Request,Low,Delhi
+Road repair needed in Delhi as soon as possible,Roads,Request,Medium,Delhi
+Road repair needed in Velachery,Roads,Complaint,Medium,Velachery
+No water supply in Mumbai as soon as possible,Water,Request,Medium,Mumbai
+No doctor available in T Nagar hospital,Health,Suggestion,High,T Nagar
+Potholes causing accidents in Mumbai,Roads,Complaint,Low,Mumbai
+Voltage fluctuation in T Nagar,Electricity,Request,Low,T Nagar
+Road repair needed in Delhi,Roads,Request,Medium,Delhi
+Water leakage issue in Delhi as soon as possible,Water,Suggestion,Medium,Delhi
+Voltage fluctuation in Delhi,Electricity,Suggestion,Low,Delhi
+Potholes causing accidents in Delhi as soon as possible,Roads,Complaint,Low,Delhi
+Ambulance delay in Bangalore immediately,Health,Request,High,Bangalore
+Power cut for last 1 day in Coimbatore immediately,Electricity,Suggestion,Low,Coimbatore
+Power cut for last 5 hours in Madurai urgent,Electricity,Suggestion,Low,Madurai
+Dirty drinking water in T Nagar urgent,Water,Suggestion,Medium,T Nagar
+Overflowing dustbins in T Nagar,Sanitation,Request,Low,T Nagar
+Ambulance delay in Madurai immediately,Health,Suggestion,High,Madurai
+No water supply in Salem immediately,Water,Suggestion,Medium,Salem
+Street lights not working in Chennai,Electricity,Request,Low,Chennai
+Potholes causing accidents in Velachery immediately,Roads,Complaint,Low,Velachery
+Dirty drinking water in Velachery as soon as possible,Water,Suggestion,Medium,Velachery
+Road repair needed in T Nagar,Roads,Request,Medium,T Nagar
+Voltage fluctuation in Chennai urgent,Electricity,Complaint,Low,Chennai
+No water supply in Madurai immediately,Water,Complaint,Medium,Madurai
+Hospital lacks facilities in Chennai immediately,Health,Complaint,High,Chennai
+Garbage not collected in Chennai,Sanitation,Request,Low,Chennai
+No doctor available in Velachery hospital as soon as possible,Health,Request,High,Velachery
+Street lights not working in T Nagar immediately,Electricity,Request,Low,T Nagar
+Overflowing dustbins in Velachery,Sanitation,Request,Low,Velachery
+Road damaged in T Nagar urgent,Roads,Complaint,Medium,T Nagar
+Road damaged in Madurai,Roads,Request,Medium,Madurai
+Voltage fluctuation in Velachery,Electricity,Request,Low,Velachery
+Dirty drinking water in Bangalore,Water,Suggestion,Medium,Bangalore
+Drainage issue in Delhi,Sanitation,Suggestion,Low,Delhi
+Power cut for last 1 day in Salem immediately,Electricity,Suggestion,Low,Salem
+No water supply in Delhi,Water,Suggestion,Medium,Delhi
+No water supply in Chennai,Water,Complaint,Medium,Chennai
+Road repair needed in Coimbatore,Roads,Request,Medium,Coimbatore
+Ambulance delay in Anna Nagar,Health,Suggestion,High,Anna Nagar
+Dirty drinking water in Delhi urgent,Water,Request,Medium,Delhi
+Potholes causing accidents in Salem as soon as possible,Roads,Complaint,Low,Salem
+Overflowing dustbins in Chennai as soon as possible,Sanitation,Request,Low,Chennai
+Drainage issue in Salem,Sanitation,Complaint,Low,Salem
+Water leakage issue in Bangalore as soon as possible,Water,Suggestion,Medium,Bangalore
+Voltage fluctuation in Delhi as soon as possible,Electricity,Request,Low,Delhi
+Road repair needed in Velachery,Roads,Suggestion,Medium,Velachery
+Garbage not collected in T Nagar immediately,Sanitation,Complaint,Low,T Nagar
+Voltage fluctuation in Coimbatore immediately,Electricity,Request,Low,Coimbatore
+Drainage issue in Delhi immediately,Sanitation,Suggestion,Low,Delhi
+Dirty drinking water in Mumbai,Water,Complaint,Medium,Mumbai
+Overflowing dustbins in Coimbatore urgent,Sanitation,Complaint,Low,Coimbatore
+Water leakage issue in Chennai,Water,Complaint,Medium,Chennai
+Drainage issue in Chennai,Sanitation,Complaint,Low,Chennai
+Power cut for last 1 day in Chennai urgent,Electricity,Suggestion,Low,Chennai
+Garbage not collected in Bangalore,Sanitation,Complaint,Low,Bangalore
+Ambulance delay in Delhi,Health,Suggestion,High,Delhi
+Potholes causing accidents in Delhi immediately,Roads,Complaint,Low,Delhi
+Garbage not collected in Velachery immediately,Sanitation,Suggestion,Low,Velachery
+No water supply in Bangalore,Water,Complaint,Medium,Bangalore
+Voltage fluctuation in Coimbatore,Electricity,Complaint,Low,Coimbatore
+Overflowing dustbins in Velachery,Sanitation,Complaint,Low,Velachery
+No water supply in Mumbai immediately,Water,Complaint,Medium,Mumbai
+Ambulance delay in Salem,Health,Complaint,High,Salem
+Hospital lacks facilities in Velachery,Health,Complaint,High,Velachery
+Overflowing dustbins in Mumbai urgent,Sanitation,Complaint,Low,Mumbai
+No doctor available in Bangalore hospital,Health,Suggestion,High,Bangalore
+Drainage issue in Delhi,Sanitation,Request,Low,Delhi
+No doctor available in Delhi hospital,Health,Request,High,Delhi
+Power cut for last 5 hours in Chennai,Electricity,Complaint,Low,Chennai
+No doctor available in T Nagar hospital urgent,Health,Suggestion,High,T Nagar
+Voltage fluctuation in Velachery as soon as possible,Electricity,Complaint,Low,Velachery
+No doctor available in Delhi hospital urgent,Health,Request,High,Delhi
+Ambulance delay in Delhi urgent,Health,Suggestion,High,Delhi
+Road repair needed in Velachery immediately,Roads,Request,Medium,Velachery
+No water supply in Bangalore,Water,Suggestion,Medium,Bangalore
+Road repair needed in Mumbai immediately,Roads,Complaint,Medium,Mumbai
+Road repair needed in T Nagar,Roads,Suggestion,Medium,T Nagar
+No water supply in Bangalore,Water,Request,Medium,Bangalore
+Ambulance delay in Mumbai,Health,Complaint,High,Mumbai
+Dirty drinking water in Mumbai,Water,Request,Medium,Mumbai
+Potholes causing accidents in Madurai,Roads,Complaint,Low,Madurai
+No water supply in Velachery,Water,Request,Medium,Velachery
+Road damaged in Salem urgent,Roads,Suggestion,Medium,Salem
+Drainage issue in Delhi,Sanitation,Suggestion,Low,Delhi
+Potholes causing accidents in Delhi,Roads,Complaint,Low,Delhi
+Drainage issue in Madurai urgent,Sanitation,Suggestion,Low,Madurai
+Drainage issue in Bangalore,Sanitation,Complaint,Low,Bangalore
+Road repair needed in Chennai as soon as possible,Roads,Suggestion,Medium,Chennai
+Road repair needed in Velachery urgent,Roads,Suggestion,Medium,Velachery
+Street lights not working in Delhi urgent,Electricity,Suggestion,Low,Delhi
+Voltage fluctuation in Coimbatore,Electricity,Request,Low,Coimbatore
+Road damaged in Bangalore,Roads,Suggestion,Medium,Bangalore
+Garbage not collected in Chennai urgent,Sanitation,Complaint,Low,Chennai
+No doctor available in Chennai hospital,Health,Request,High,Chennai
+Dirty drinking water in Delhi urgent,Water,Suggestion,Medium,Delhi
+No water supply in Velachery urgent,Water,Suggestion,Medium,Velachery
+No doctor available in Mumbai hospital,Health,Request,High,Mumbai
+No doctor available in Chennai hospital,Health,Complaint,High,Chennai
+Road repair needed in Velachery,Roads,Suggestion,Medium,Velachery
+Power cut for last 5 hours in T Nagar,Electricity,Request,Low,T Nagar
+No doctor available in Bangalore hospital,Health,Request,High,Bangalore
+Potholes causing accidents in Chennai,Roads,Request,Low,Chennai
+Ambulance delay in Velachery,Health,Complaint,High,Velachery
+Hospital lacks facilities in Anna Nagar,Health,Suggestion,High,Anna Nagar
+No water supply in T Nagar,Water,Request,Medium,T Nagar
+Power cut for last 2 hours in Salem as soon as possible,Electricity,Suggestion,Low,Salem
+Road damaged in Salem urgent,Roads,Complaint,Medium,Salem
+Ambulance delay in Salem urgent,Health,Suggestion,High,Salem
+Water leakage issue in Chennai,Water,Complaint,Medium,Chennai
+Voltage fluctuation in Coimbatore,Electricity,Suggestion,Low,Coimbatore
+Hospital lacks facilities in Coimbatore,Health,Suggestion,High,Coimbatore
+No doctor available in Salem hospital immediately,Health,Complaint,High,Salem
+Dirty drinking water in Madurai urgent,Water,Request,Medium,Madurai
+Road damaged in T Nagar urgent,Roads,Complaint,Medium,T Nagar
+Overflowing dustbins in Bangalore urgent,Sanitation,Complaint,Low,Bangalore
+Garbage not collected in Madurai,Sanitation,Request,Low,Madurai
+Drainage issue in T Nagar,Sanitation,Suggestion,Low,T Nagar
+Power cut for last 2 hours in Velachery,Electricity,Suggestion,Low,Velachery
+Power cut for last 1 day in Mumbai,Electricity,Request,Low,Mumbai
+No water supply in T Nagar,Water,Request,Medium,T Nagar
+Street lights not working in Madurai,Electricity,Complaint,Low,Madurai
+Overflowing dustbins in Delhi,Sanitation,Suggestion,Low,Delhi
+Street lights not working in Bangalore,Electricity,Request,Low,Bangalore
+No doctor available in Velachery hospital,Health,Request,High,Velachery
+Power cut for last 2 hours in Velachery urgent,Electricity,Request,Low,Velachery
+Power cut for last 2 hours in Chennai,Electricity,Complaint,Low,Chennai
+Road repair needed in T Nagar urgent,Roads,Suggestion,Medium,T Nagar
+Road repair needed in Chennai,Roads,Request,Medium,Chennai
+Hospital lacks facilities in Madurai immediately,Health,Suggestion,High,Madurai
+Hospital lacks facilities in Madurai,Health,Complaint,High,Madurai
+Water leakage issue in Delhi,Water,Complaint,Medium,Delhi
+Drainage issue in T Nagar,Sanitation,Request,Low,T Nagar
+Hospital lacks facilities in Chennai,Health,Suggestion,High,Chennai
+Ambulance delay in Madurai as soon as possible,Health,Request,High,Madurai
+Dirty drinking water in Chennai urgent,Water,Request,Medium,Chennai
+Water leakage issue in T Nagar,Water,Complaint,Medium,T Nagar
+Drainage issue in T Nagar urgent,Sanitation,Suggestion,Low,T Nagar
+Power cut for last 5 hours in Bangalore,Electricity,Suggestion,Low,Bangalore
+Road damaged in Anna Nagar immediately,Roads,Complaint,Medium,Anna Nagar
+Water leakage issue in T Nagar,Water,Complaint,Medium,T Nagar
+Overflowing dustbins in Bangalore,Sanitation,Suggestion,Low,Bangalore
+No water supply in Bangalore,Water,Request,Medium,Bangalore
+Dirty drinking water in Chennai urgent,Water,Complaint,Medium,Chennai
+Dirty drinking water in Salem urgent,Water,Suggestion,Medium,Salem
+Potholes causing accidents in Mumbai immediately,Roads,Request,Low,Mumbai
+Hospital lacks facilities in Salem as soon as possible,Health,Suggestion,High,Salem
+Street lights not working in Madurai immediately,Electricity,Complaint,Low,Madurai
+Road damaged in Salem,Roads,Complaint,Medium,Salem
+Dirty drinking water in Chennai as soon as possible,Water,Suggestion,Medium,Chennai
+Drainage issue in Bangalore,Sanitation,Suggestion,Low,Bangalore
+Potholes causing accidents in Anna Nagar immediately,Roads,Complaint,Low,Anna Nagar
+Voltage fluctuation in Delhi,Electricity,Suggestion,Low,Delhi
+Road repair needed in T Nagar immediately,Roads,Suggestion,Medium,T Nagar
+Voltage fluctuation in Delhi urgent,Electricity,Complaint,Low,Delhi
+Road damaged in T Nagar,Roads,Complaint,Medium,T Nagar
+Road damaged in Chennai,Roads,Request,Medium,Chennai
+Potholes causing accidents in Chennai,Roads,Suggestion,Low,Chennai
+Drainage issue in Mumbai,Sanitation,Request,Low,Mumbai
+Street lights not working in Chennai,Electricity,Request,Low,Chennai
+Road damaged in Delhi immediately,Roads,Suggestion,Medium,Delhi
+No water supply in Delhi,Water,Suggestion,Medium,Delhi
+Potholes causing accidents in Chennai,Roads,Request,Low,Chennai
+Road repair needed in Salem urgent,Roads,Request,Medium,Salem
+Ambulance delay in Anna Nagar,Health,Request,High,Anna Nagar
+Overflowing dustbins in Chennai,Sanitation,Request,Low,Chennai
+Drainage issue in Velachery,Sanitation,Request,Low,Velachery
+Ambulance delay in Velachery,Health,Complaint,High,Velachery
+Power cut for last 1 day in Velachery immediately,Electricity,Suggestion,Low,Velachery
+Drainage issue in Madurai immediately,Sanitation,Suggestion,Low,Madurai
+No doctor available in T Nagar hospital,Health,Suggestion,High,T Nagar
+Ambulance delay in Chennai,Health,Request,High,Chennai
+No water supply in Coimbatore,Water,Request,Medium,Coimbatore
+Garbage not collected in Mumbai,Sanitation,Complaint,Low,Mumbai
+Voltage fluctuation in Salem,Electricity,Complaint,Low,Salem
+Road repair needed in Velachery urgent,Roads,Request,Medium,Velachery
+Hospital lacks facilities in Delhi,Health,Complaint,High,Delhi
+Ambulance delay in Coimbatore immediately,Health,Suggestion,High,Coimbatore
+Potholes causing accidents in Salem,Roads,Complaint,Low,Salem
+No doctor available in Velachery hospital immediately,Health,Suggestion,High,Velachery
+Drainage issue in Mumbai,Sanitation,Request,Low,Mumbai
+Dirty drinking water in Salem,Water,Complaint,Medium,Salem
+Street lights not working in Mumbai immediately,Electricity,Request,Low,Mumbai
+Hospital lacks facilities in T Nagar urgent,Health,Request,High,T Nagar
+Ambulance delay in Delhi as soon as possible,Health,Suggestion,High,Delhi
+Potholes causing accidents in Coimbatore,Roads,Request,Low,Coimbatore
+Ambulance delay in Madurai urgent,Health,Suggestion,High,Madurai
+Ambulance delay in Anna Nagar,Health,Complaint,High,Anna Nagar
+Overflowing dustbins in Velachery,Sanitation,Request,Low,Velachery
+Overflowing dustbins in Bangalore,Sanitation,Request,Low,Bangalore
+Road repair needed in Chennai,Roads,Request,Medium,Chennai
+Road repair needed in Coimbatore as soon as possible,Roads,Complaint,Medium,Coimbatore
+Ambulance delay in Delhi,Health,Suggestion,High,Delhi
+Ambulance delay in Mumbai as soon as possible,Health,Suggestion,High,Mumbai
+Potholes causing accidents in T Nagar immediately,Roads,Request,Low,T Nagar
+Drainage issue in Coimbatore,Sanitation,Request,Low,Coimbatore
+No doctor available in Bangalore hospital,Health,Suggestion,High,Bangalore
+Ambulance delay in Anna Nagar as soon as possible,Health,Request,High,Anna Nagar
+Garbage not collected in Bangalore,Sanitation,Complaint,Low,Bangalore
+Voltage fluctuation in Bangalore urgent,Electricity,Complaint,Low,Bangalore
+No doctor available in Bangalore hospital,Health,Complaint,High,Bangalore
+Street lights not working in Coimbatore urgent,Electricity,Request,Low,Coimbatore
+Water leakage issue in Salem immediately,Water,Complaint,Medium,Salem
+No water supply in Coimbatore,Water,Suggestion,Medium,Coimbatore
+Voltage fluctuation in Madurai as soon as possible,Electricity,Complaint,Low,Madurai
+No water supply in Coimbatore,Water,Complaint,Medium,Coimbatore
+Ambulance delay in Delhi immediately,Health,Request,High,Delhi
+Power cut for last 3 days in Velachery,Electricity,Suggestion,Low,Velachery
+Water leakage issue in Coimbatore,Water,Complaint,Medium,Coimbatore
+Road damaged in Salem,Roads,Complaint,Medium,Salem
+Ambulance delay in Anna Nagar urgent,Health,Complaint,High,Anna Nagar
+Ambulance delay in Anna Nagar,Health,Suggestion,High,Anna Nagar
+Street lights not working in Delhi,Electricity,Suggestion,Low,Delhi
+Street lights not working in Velachery,Electricity,Complaint,Low,Velachery
+Drainage issue in Velachery,Sanitation,Request,Low,Velachery
+Dirty drinking water in Salem,Water,Complaint,Medium,Salem
+Ambulance delay in Velachery,Health,Request,High,Velachery
+Road damaged in Mumbai urgent,Roads,Complaint,Medium,Mumbai
+Hospital lacks facilities in Coimbatore,Health,Suggestion,High,Coimbatore
+Voltage fluctuation in Coimbatore as soon as possible,Electricity,Suggestion,Low,Coimbatore
+Ambulance delay in Delhi,Health,Complaint,High,Delhi
+Potholes causing accidents in Salem,Roads,Request,Low,Salem
+Street lights not working in Bangalore,Electricity,Complaint,Low,Bangalore
+Potholes causing accidents in Chennai,Roads,Request,Low,Chennai
+Overflowing dustbins in Bangalore urgent,Sanitation,Complaint,Low,Bangalore
+Road repair needed in Salem,Roads,Suggestion,Medium,Salem
+Power cut for last 1 day in Salem immediately,Electricity,Complaint,Low,Salem
+Voltage fluctuation in Bangalore,Electricity,Request,Low,Bangalore
+Road repair needed in Delhi,Roads,Complaint,Medium,Delhi
+Power cut for last 2 hours in Delhi,Electricity,Request,Low,Delhi
+Power cut for last 1 day in Anna Nagar urgent,Electricity,Suggestion,Low,Anna Nagar
+Street lights not working in Mumbai as soon as possible,Electricity,Request,Low,Mumbai
+Drainage issue in Coimbatore immediately,Sanitation,Request,Low,Coimbatore
+Road damaged in Delhi as soon as possible,Roads,Complaint,Medium,Delhi
+Voltage fluctuation in Velachery,Electricity,Request,Low,Velachery
+Ambulance delay in T Nagar as soon as possible,Health,Request,High,T Nagar
+Dirty drinking water in Bangalore,Water,Suggestion,Medium,Bangalore
+Road repair needed in Delhi,Roads,Request,Medium,Delhi
+Street lights not working in T Nagar urgent,Electricity,Request,Low,T Nagar
+Dirty drinking water in Coimbatore,Water,Suggestion,Medium,Coimbatore
+Water leakage issue in Chennai,Water,Request,Medium,Chennai
+Dirty drinking water in Bangalore immediately,Water,Request,Medium,Bangalore
+Road damaged in Anna Nagar urgent,Roads,Complaint,Medium,Anna Nagar
+No doctor available in Madurai hospital,Health,Suggestion,High,Madurai
+Voltage fluctuation in Salem,Electricity,Suggestion,Low,Salem
+Hospital lacks facilities in Mumbai as soon as possible,Health,Request,High,Mumbai
+Hospital lacks facilities in Anna Nagar,Health,Complaint,High,Anna Nagar
+No water supply in Velachery,Water,Suggestion,Medium,Velachery
+Garbage not collected in Mumbai immediately,Sanitation,Request,Low,Mumbai
+Power cut for last 2 hours in Velachery,Electricity,Suggestion,Low,Velachery
+Road repair needed in Mumbai,Roads,Request,Medium,Mumbai
+Road damaged in Velachery,Roads,Complaint,Medium,Velachery
+Voltage fluctuation in Mumbai,Electricity,Suggestion,Low,Mumbai
+Drainage issue in Madurai,Sanitation,Suggestion,Low,Madurai
+Garbage not collected in Velachery,Sanitation,Suggestion,Low,Velachery
+Garbage not collected in T Nagar urgent,Sanitation,Complaint,Low,T Nagar
+Dirty drinking water in Bangalore immediately,Water,Request,Medium,Bangalore
+Street lights not working in Bangalore as soon as possible,Electricity,Complaint,Low,Bangalore
+No water supply in Bangalore,Water,Request,Medium,Bangalore
+Dirty drinking water in Anna Nagar,Water,Complaint,Medium,Anna Nagar
+Voltage fluctuation in Mumbai,Electricity,Request,Low,Mumbai
+Drainage issue in Mumbai as soon as possible,Sanitation,Request,Low,Mumbai
+Road damaged in Salem urgent,Roads,Suggestion,Medium,Salem
+Garbage not collected in Coimbatore,Sanitation,Complaint,Low,Coimbatore
+Road damaged in Anna Nagar,Roads,Complaint,Medium,Anna Nagar
+Hospital lacks facilities in T Nagar urgent,Health,Suggestion,High,T Nagar
+Drainage issue in Delhi immediately,Sanitation,Suggestion,Low,Delhi
+Dirty drinking water in Madurai,Water,Request,Medium,Madurai
+Road repair needed in T Nagar,Roads,Complaint,Medium,T Nagar
+No water supply in Delhi as soon as possible,Water,Request,Medium,Delhi
+No doctor available in Anna Nagar hospital immediately,Health,Suggestion,High,Anna Nagar
+Garbage not collected in Bangalore,Sanitation,Request,Low,Bangalore
+No doctor available in Velachery hospital urgent,Health,Suggestion,High,Velachery
+No water supply in Velachery as soon as possible,Water,Request,Medium,Velachery
+Road repair needed in Mumbai,Roads,Request,Medium,Mumbai
+Voltage fluctuation in Anna Nagar,Electricity,Complaint,Low,Anna Nagar
+Garbage not collected in Delhi,Sanitation,Request,Low,Delhi
+Overflowing dustbins in Mumbai,Sanitation,Request,Low,Mumbai
+Overflowing dustbins in Velachery,Sanitation,Request,Low,Velachery
+Road repair needed in Delhi,Roads,Suggestion,Medium,Delhi
+Drainage issue in Velachery,Sanitation,Complaint,Low,Velachery
+Potholes causing accidents in Chennai urgent,Roads,Suggestion,Low,Chennai
+Dirty drinking water in Anna Nagar immediately,Water,Complaint,Medium,Anna Nagar
+Garbage not collected in Salem as soon as possible,Sanitation,Request,Low,Salem
+Dirty drinking water in Madurai,Water,Request,Medium,Madurai
+Hospital lacks facilities in Bangalore,Health,Request,High,Bangalore
+Road damaged in Bangalore,Roads,Request,Medium,Bangalore
+Ambulance delay in Mumbai,Health,Suggestion,High,Mumbai
+Ambulance delay in Delhi,Health,Suggestion,High,Delhi
+Drainage issue in Velachery,Sanitation,Suggestion,Low,Velachery
+Hospital lacks facilities in Chennai as soon as possible,Health,Complaint,High,Chennai
+Hospital lacks facilities in Anna Nagar,Health,Suggestion,High,Anna Nagar
+Voltage fluctuation in Chennai,Electricity,Request,Low,Chennai
+Voltage fluctuation in T Nagar,Electricity,Suggestion,Low,T Nagar
+Road repair needed in Velachery,Roads,Complaint,Medium,Velachery
+Dirty drinking water in Coimbatore,Water,Request,Medium,Coimbatore
+Potholes causing accidents in Bangalore urgent,Roads,Request,Low,Bangalore
+Hospital lacks facilities in T Nagar urgent,Health,Complaint,High,T Nagar
+No water supply in Velachery as soon as possible,Water,Request,Medium,Velachery
+Road damaged in Delhi urgent,Roads,Suggestion,Medium,Delhi
+No doctor available in Anna Nagar hospital,Health,Request,High,Anna Nagar
+Hospital lacks facilities in Velachery,Health,Complaint,High,Velachery
+Road damaged in Coimbatore,Roads,Complaint,Medium,Coimbatore
+Garbage not collected in Delhi,Sanitation,Suggestion,Low,Delhi
+Ambulance delay in Salem as soon as possible,Health,Complaint,High,Salem
+Dirty drinking water in Chennai,Water,Request,Medium,Chennai
+Water leakage issue in Madurai immediately,Water,Request,Medium,Madurai
+Ambulance delay in Madurai,Health,Request,High,Madurai
+Road damaged in Mumbai,Roads,Request,Medium,Mumbai
+Voltage fluctuation in Delhi,Electricity,Suggestion,Low,Delhi
+Ambulance delay in Bangalore urgent,Health,Complaint,High,Bangalore
+Voltage fluctuation in Anna Nagar urgent,Electricity,Complaint,Low,Anna Nagar
+Voltage fluctuation in Coimbatore,Electricity,Complaint,Low,Coimbatore
+Drainage issue in Bangalore,Sanitation,Request,Low,Bangalore
+Street lights not working in T Nagar urgent,Electricity,Suggestion,Low,T Nagar
+Water leakage issue in Chennai immediately,Water,Complaint,Medium,Chennai
+Road repair needed in Coimbatore,Roads,Request,Medium,Coimbatore
+Voltage fluctuation in Madurai,Electricity,Complaint,Low,Madurai
+Street lights not working in Madurai urgent,Electricity,Complaint,Low,Madurai
+Hospital lacks facilities in T Nagar,Health,Suggestion,High,T Nagar
+Potholes causing accidents in Bangalore,Roads,Suggestion,Low,Bangalore
+Water leakage issue in Coimbatore,Water,Request,Medium,Coimbatore
+No doctor available in Chennai hospital,Health,Complaint,High,Chennai
+Road repair needed in Chennai urgent,Roads,Complaint,Medium,Chennai
+Dirty drinking water in Anna Nagar,Water,Request,Medium,Anna Nagar
+Drainage issue in Salem immediately,Sanitation,Complaint,Low,Salem
+Water leakage issue in Velachery as soon as possible,Water,Suggestion,Medium,Velachery
+Garbage not collected in Bangalore,Sanitation,Complaint,Low,Bangalore
+Ambulance delay in Madurai urgent,Health,Complaint,High,Madurai
+Garbage not collected in Madurai urgent,Sanitation,Suggestion,Low,Madurai
+Potholes causing accidents in Salem,Roads,Suggestion,Low,Salem
+Voltage fluctuation in Coimbatore,Electricity,Complaint,Low,Coimbatore
+Potholes causing accidents in T Nagar,Roads,Complaint,Low,T Nagar
+Voltage fluctuation in Anna Nagar immediately,Electricity,Complaint,Low,Anna Nagar
+No water supply in Velachery,Water,Complaint,Medium,Velachery
+Dirty drinking water in T Nagar as soon as possible,Water,Request,Medium,T Nagar
+Power cut for last 1 day in Salem,Electricity,Suggestion,Low,Salem
+Hospital lacks facilities in Mumbai,Health,Request,High,Mumbai
+Voltage fluctuation in Chennai as soon as possible,Electricity,Complaint,Low,Chennai
+Road damaged in Anna Nagar immediately,Roads,Complaint,Medium,Anna Nagar
+Street lights not working in Delhi,Electricity,Request,Low,Delhi
+Potholes causing accidents in Coimbatore,Roads,Suggestion,Low,Coimbatore
+Power cut for last 1 day in Chennai,Electricity,Request,Low,Chennai
+Voltage fluctuation in Bangalore,Electricity,Suggestion,Low,Bangalore
+Voltage fluctuation in Madurai,Electricity,Complaint,Low,Madurai
+Power cut for last 2 hours in Salem,Electricity,Suggestion,Low,Salem
+Ambulance delay in Delhi,Health,Complaint,High,Delhi
+No water supply in Chennai,Water,Complaint,Medium,Chennai
+Potholes causing accidents in Madurai,Roads,Request,Low,Madurai
+Power cut for last 5 hours in Mumbai,Electricity,Complaint,Low,Mumbai
+Overflowing dustbins in T Nagar,Sanitation,Request,Low,T Nagar
+Drainage issue in Delhi as soon as possible,Sanitation,Request,Low,Delhi
+Drainage issue in Chennai,Sanitation,Suggestion,Low,Chennai
+Overflowing dustbins in Salem,Sanitation,Request,Low,Salem
+Voltage fluctuation in Velachery,Electricity,Complaint,Low,Velachery
+Potholes causing accidents in Mumbai immediately,Roads,Complaint,Low,Mumbai
+Dirty drinking water in Velachery,Water,Suggestion,Medium,Velachery
+Dirty drinking water in Salem,Water,Suggestion,Medium,Salem
+Hospital lacks facilities in Bangalore urgent,Health,Suggestion,High,Bangalore
+Ambulance delay in Coimbatore immediately,Health,Complaint,High,Coimbatore
+Potholes causing accidents in Salem urgent,Roads,Request,Low,Salem
+Drainage issue in Coimbatore immediately,Sanitation,Request,Low,Coimbatore
+Drainage issue in Salem,Sanitation,Request,Low,Salem
+Road repair needed in Madurai,Roads,Request,Medium,Madurai
+Voltage fluctuation in Velachery,Electricity,Suggestion,Low,Velachery
+Road damaged in Anna Nagar,Roads,Complaint,Medium,Anna Nagar
+Drainage issue in T Nagar,Sanitation,Suggestion,Low,T Nagar
+Voltage fluctuation in Velachery as soon as possible,Electricity,Suggestion,Low,Velachery
+Road repair needed in Bangalore immediately,Roads,Complaint,Medium,Bangalore
+Overflowing dustbins in Madurai immediately,Sanitation,Complaint,Low,Madurai
+Hospital lacks facilities in Madurai,Health,Complaint,High,Madurai
+Overflowing dustbins in Anna Nagar,Sanitation,Suggestion,Low,Anna Nagar
+Power cut for last 1 day in Bangalore,Electricity,Suggestion,Low,Bangalore
+Water leakage issue in Bangalore as soon as possible,Water,Suggestion,Medium,Bangalore
+No doctor available in Coimbatore hospital,Health,Suggestion,High,Coimbatore
+Ambulance delay in T Nagar immediately,Health,Request,High,T Nagar
+Hospital lacks facilities in Delhi immediately,Health,Request,High,Delhi
+Road repair needed in Velachery immediately,Roads,Request,Medium,Velachery
+Hospital lacks facilities in Salem,Health,Complaint,High,Salem
+Dirty drinking water in T Nagar,Water,Suggestion,Medium,T Nagar
+Hospital lacks facilities in Salem,Health,Suggestion,High,Salem
+Ambulance delay in Bangalore as soon as possible,Health,Suggestion,High,Bangalore
+Ambulance delay in Chennai,Health,Request,High,Chennai
+Garbage not collected in Anna Nagar,Sanitation,Suggestion,Low,Anna Nagar
+Overflowing dustbins in Velachery as soon as possible,Sanitation,Suggestion,Low,Velachery
+Potholes causing accidents in Salem as soon as possible,Roads,Complaint,Low,Salem
+Garbage not collected in Chennai immediately,Sanitation,Request,Low,Chennai
+Ambulance delay in Velachery urgent,Health,Complaint,High,Velachery
+No doctor available in Salem hospital immediately,Health,Complaint,High,Salem
+Street lights not working in Coimbatore urgent,Electricity,Request,Low,Coimbatore
+Street lights not working in Delhi as soon as possible,Electricity,Request,Low,Delhi
+No water supply in Mumbai,Water,Suggestion,Medium,Mumbai
+Water leakage issue in Anna Nagar immediately,Water,Complaint,Medium,Anna Nagar
+Dirty drinking water in T Nagar,Water,Complaint,Medium,T Nagar
+Road damaged in Mumbai,Roads,Request,Medium,Mumbai
+No water supply in Madurai immediately,Water,Complaint,Medium,Madurai
+Hospital lacks facilities in Madurai,Health,Suggestion,High,Madurai
+Overflowing dustbins in Delhi urgent,Sanitation,Complaint,Low,Delhi
+Hospital lacks facilities in Bangalore as soon as possible,Health,Suggestion,High,Bangalore
+Potholes causing accidents in Bangalore,Roads,Suggestion,Low,Bangalore
+Potholes causing accidents in Anna Nagar urgent,Roads,Complaint,Low,Anna Nagar
+No water supply in Salem,Water,Complaint,Medium,Salem
+Drainage issue in Bangalore,Sanitation,Complaint,Low,Bangalore
+Street lights not working in Chennai urgent,Electricity,Request,Low,Chennai
+Road repair needed in Bangalore,Roads,Suggestion,Medium,Bangalore
+Drainage issue in Madurai immediately,Sanitation,Request,Low,Madurai
+Street lights not working in Coimbatore,Electricity,Suggestion,Low,Coimbatore
+Street lights not working in Bangalore,Electricity,Request,Low,Bangalore
+Drainage issue in Chennai,Sanitation,Suggestion,Low,Chennai
+Hospital lacks facilities in Chennai,Health,Suggestion,High,Chennai
+Power cut for last 5 hours in Mumbai immediately,Electricity,Suggestion,Low,Mumbai
+Potholes causing accidents in Coimbatore,Roads,Request,Low,Coimbatore
+Potholes causing accidents in Anna Nagar,Roads,Request,Low,Anna Nagar
+Road repair needed in Bangalore immediately,Roads,Suggestion,Medium,Bangalore
+No doctor available in T Nagar hospital as soon as possible,Health,Request,High,T Nagar
+Dirty drinking water in Madurai,Water,Request,Medium,Madurai
+Street lights not working in Chennai,Electricity,Suggestion,Low,Chennai
+No doctor available in Mumbai hospital urgent,Health,Suggestion,High,Mumbai
+Ambulance delay in Madurai urgent,Health,Request,High,Madurai
+No doctor available in Coimbatore hospital,Health,Complaint,High,Coimbatore
+Road repair needed in Anna Nagar urgent,Roads,Request,Medium,Anna Nagar
+Overflowing dustbins in Velachery,Sanitation,Complaint,Low,Velachery
+Garbage not collected in T Nagar urgent,Sanitation,Suggestion,Low,T Nagar
+Hospital lacks facilities in Madurai urgent,Health,Complaint,High,Madurai
+Road repair needed in Anna Nagar,Roads,Complaint,Medium,Anna Nagar
+Garbage not collected in Anna Nagar,Sanitation,Request,Low,Anna Nagar
+Road damaged in Salem,Roads,Request,Medium,Salem
+Voltage fluctuation in Mumbai,Electricity,Complaint,Low,Mumbai
+Power cut for last 1 day in Anna Nagar,Electricity,Request,Low,Anna Nagar
+Drainage issue in Delhi as soon as possible,Sanitation,Complaint,Low,Delhi
+Hospital lacks facilities in Chennai,Health,Request,High,Chennai
+No doctor available in Coimbatore hospital,Health,Complaint,High,Coimbatore
+Ambulance delay in Chennai,Health,Complaint,High,Chennai
+Garbage not collected in Madurai,Sanitation,Complaint,Low,Madurai
+Road repair needed in Coimbatore,Roads,Suggestion,Medium,Coimbatore
+Voltage fluctuation in Anna Nagar,Electricity,Complaint,Low,Anna Nagar
+Hospital lacks facilities in Anna Nagar,Health,Request,High,Anna Nagar
+Potholes causing accidents in Mumbai,Roads,Complaint,Low,Mumbai
+Water leakage issue in Velachery,Water,Complaint,Medium,Velachery
+Ambulance delay in Delhi as soon as possible,Health,Suggestion,High,Delhi
+Road damaged in Madurai immediately,Roads,Complaint,Medium,Madurai
+No water supply in Chennai,Water,Complaint,Medium,Chennai
+Street lights not working in Bangalore,Electricity,Complaint,Low,Bangalore
+Road damaged in T Nagar,Roads,Complaint,Medium,T Nagar
+Road damaged in Anna Nagar,Roads,Request,Medium,Anna Nagar
+Road repair needed in Delhi,Roads,Suggestion,Medium,Delhi
+Street lights not working in T Nagar as soon as possible,Electricity,Request,Low,T Nagar
+Ambulance delay in Delhi urgent,Health,Complaint,High,Delhi
+No water supply in Madurai,Water,Request,Medium,Madurai
+Road damaged in Delhi,Roads,Complaint,Medium,Delhi
+Road damaged in Delhi,Roads,Complaint,Medium,Delhi
+Drainage issue in Mumbai as soon as possible,Sanitation,Request,Low,Mumbai
+Street lights not working in Mumbai,Electricity,Request,Low,Mumbai
+Dirty drinking water in Coimbatore,Water,Request,Medium,Coimbatore
+No water supply in Madurai,Water,Suggestion,Medium,Madurai
+Road repair needed in Mumbai urgent,Roads,Suggestion,Medium,Mumbai
+Dirty drinking water in Chennai immediately,Water,Request,Medium,Chennai
+Garbage not collected in Coimbatore,Sanitation,Suggestion,Low,Coimbatore
+Street lights not working in Delhi immediately,Electricity,Suggestion,Low,Delhi
+Overflowing dustbins in Bangalore,Sanitation,Request,Low,Bangalore
+No doctor available in Anna Nagar hospital,Health,Suggestion,High,Anna Nagar
+Power cut for last 2 hours in Delhi,Electricity,Suggestion,Low,Delhi
+Hospital lacks facilities in Madurai,Health,Suggestion,High,Madurai
+Hospital lacks facilities in Coimbatore as soon as possible,Health,Suggestion,High,Coimbatore
+Ambulance delay in Chennai,Health,Request,High,Chennai
+Overflowing dustbins in T Nagar immediately,Sanitation,Complaint,Low,T Nagar
+Drainage issue in Mumbai urgent,Sanitation,Suggestion,Low,Mumbai
+Street lights not working in Anna Nagar immediately,Electricity,Complaint,Low,Anna Nagar
+Hospital lacks facilities in Mumbai urgent,Health,Request,High,Mumbai
+Garbage not collected in Madurai urgent,Sanitation,Suggestion,Low,Madurai
+Road repair needed in T Nagar,Roads,Request,Medium,T Nagar
+Road repair needed in Madurai,Roads,Request,Medium,Madurai
+Voltage fluctuation in Mumbai urgent,Electricity,Suggestion,Low,Mumbai
+Voltage fluctuation in Salem immediately,Electricity,Request,Low,Salem
+Water leakage issue in Delhi,Water,Complaint,Medium,Delhi
+Potholes causing accidents in T Nagar,Roads,Suggestion,Low,T Nagar
+Water leakage issue in Madurai immediately,Water,Suggestion,Medium,Madurai
+Dirty drinking water in Chennai,Water,Request,Medium,Chennai
+Potholes causing accidents in Anna Nagar,Roads,Suggestion,Low,Anna Nagar
+Power cut for last 3 days in Chennai,Electricity,Request,Low,Chennai
+Road damaged in Delhi,Roads,Request,Medium,Delhi
+Potholes causing accidents in Coimbatore urgent,Roads,Complaint,Low,Coimbatore
+Water leakage issue in Delhi urgent,Water,Suggestion,Medium,Delhi
+No water supply in Coimbatore,Water,Request,Medium,Coimbatore
+No doctor available in Salem hospital,Health,Request,High,Salem
+Road damaged in Velachery as soon as possible,Roads,Request,Medium,Velachery
+No doctor available in Velachery hospital,Health,Request,High,Velachery
+Street lights not working in T Nagar,Electricity,Suggestion,Low,T Nagar
+Road repair needed in Anna Nagar,Roads,Complaint,Medium,Anna Nagar
+Water leakage issue in Bangalore,Water,Suggestion,Medium,Bangalore
+Road damaged in Madurai,Roads,Complaint,Medium,Madurai
+Potholes causing accidents in T Nagar,Roads,Complaint,Low,T Nagar
+Voltage fluctuation in Chennai as soon as possible,Electricity,Request,Low,Chennai
+Garbage not collected in Mumbai,Sanitation,Suggestion,Low,Mumbai
+No water supply in Coimbatore,Water,Request,Medium,Coimbatore
+Power cut for last 1 day in Coimbatore,Electricity,Complaint,Low,Coimbatore
+Overflowing dustbins in Madurai urgent,Sanitation,Request,Low,Madurai
+Power cut for last 1 day in Madurai,Electricity,Request,Low,Madurai
+Water leakage issue in Coimbatore,Water,Complaint,Medium,Coimbatore
+Potholes causing accidents in Bangalore as soon as possible,Roads,Suggestion,Low,Bangalore
+Street lights not working in Madurai,Electricity,Request,Low,Madurai
+Hospital lacks facilities in Anna Nagar as soon as possible,Health,Complaint,High,Anna Nagar
+No water supply in Mumbai,Water,Complaint,Medium,Mumbai
+Drainage issue in Anna Nagar,Sanitation,Complaint,Low,Anna Nagar
+Road damaged in Madurai,Roads,Complaint,Medium,Madurai
+Water leakage issue in Bangalore,Water,Complaint,Medium,Bangalore
+Drainage issue in Coimbatore,Sanitation,Request,Low,Coimbatore
+Road repair needed in Anna Nagar,Roads,Request,Medium,Anna Nagar
+Garbage not collected in Bangalore,Sanitation,Suggestion,Low,Bangalore
+Dirty drinking water in T Nagar,Water,Suggestion,Medium,T Nagar
+Drainage issue in Delhi,Sanitation,Complaint,Low,Delhi
+Overflowing dustbins in Velachery,Sanitation,Request,Low,Velachery
+Road repair needed in Mumbai immediately,Roads,Request,Medium,Mumbai
+Garbage not collected in Chennai,Sanitation,Request,Low,Chennai
+Voltage fluctuation in T Nagar,Electricity,Request,Low,T Nagar
+Street lights not working in Bangalore as soon as possible,Electricity,Suggestion,Low,Bangalore
+Drainage issue in Bangalore immediately,Sanitation,Request,Low,Bangalore
+Road damaged in Mumbai,Roads,Request,Medium,Mumbai
+Voltage fluctuation in Bangalore,Electricity,Complaint,Low,Bangalore
+Hospital lacks facilities in Anna Nagar immediately,Health,Request,High,Anna Nagar
+Hospital lacks facilities in Mumbai,Health,Suggestion,High,Mumbai
+Ambulance delay in Anna Nagar,Health,Complaint,High,Anna Nagar
+Power cut for last 1 day in T Nagar,Electricity,Request,Low,T Nagar
+Potholes causing accidents in Anna Nagar,Roads,Suggestion,Low,Anna Nagar
+Road damaged in Coimbatore,Roads,Request,Medium,Coimbatore
+No doctor available in Mumbai hospital as soon as possible,Health,Suggestion,High,Mumbai
+Hospital lacks facilities in Mumbai as soon as possible,Health,Suggestion,High,Mumbai
+Ambulance delay in Anna Nagar urgent,Health,Request,High,Anna Nagar
+Street lights not working in Mumbai,Electricity,Complaint,Low,Mumbai
+Road repair needed in Velachery urgent,Roads,Complaint,Medium,Velachery
+Dirty drinking water in Delhi,Water,Complaint,Medium,Delhi
+Ambulance delay in Madurai immediately,Health,Suggestion,High,Madurai
+Garbage not collected in Salem,Sanitation,Suggestion,Low,Salem
+Ambulance delay in Bangalore as soon as possible,Health,Request,High,Bangalore
+Road damaged in Salem,Roads,Request,Medium,Salem
+Road damaged in Anna Nagar,Roads,Complaint,Medium,Anna Nagar
+Street lights not working in Coimbatore urgent,Electricity,Complaint,Low,Coimbatore
+No doctor available in Bangalore hospital,Health,Request,High,Bangalore
+Road damaged in Chennai urgent,Roads,Complaint,Medium,Chennai
+Power cut for last 2 hours in Velachery as soon as possible,Electricity,Request,Low,Velachery
+Power cut for last 2 hours in Velachery immediately,Electricity,Suggestion,Low,Velachery
+Voltage fluctuation in T Nagar as soon as possible,Electricity,Suggestion,Low,T Nagar
+No doctor available in Bangalore hospital,Health,Complaint,High,Bangalore
+Road repair needed in Chennai immediately,Roads,Suggestion,Medium,Chennai
+Ambulance delay in Anna Nagar,Health,Request,High,Anna Nagar
+Voltage fluctuation in Delhi,Electricity,Complaint,Low,Delhi
+Road damaged in Chennai as soon as possible,Roads,Suggestion,Medium,Chennai
+Overflowing dustbins in Madurai,Sanitation,Request,Low,Madurai
+Ambulance delay in Coimbatore,Health,Suggestion,High,Coimbatore
+Power cut for last 1 day in Velachery,Electricity,Request,Low,Velachery
+Street lights not working in Velachery as soon as possible,Electricity,Request,Low,Velachery
+No water supply in Chennai as soon as possible,Water,Request,Medium,Chennai
+Road damaged in Coimbatore,Roads,Request,Medium,Coimbatore
+Voltage fluctuation in Velachery,Electricity,Complaint,Low,Velachery
+Dirty drinking water in Bangalore immediately,Water,Complaint,Medium,Bangalore
+Garbage not collected in Coimbatore,Sanitation,Complaint,Low,Coimbatore
+Garbage not collected in Chennai,Sanitation,Request,Low,Chennai
+Street lights not working in Madurai immediately,Electricity,Suggestion,Low,Madurai
+Road repair needed in Velachery urgent,Roads,Suggestion,Medium,Velachery
+Garbage not collected in Madurai immediately,Sanitation,Complaint,Low,Madurai
+Hospital lacks facilities in Salem,Health,Request,High,Salem
+Dirty drinking water in Salem immediately,Water,Complaint,Medium,Salem
+No water supply in Delhi,Water,Suggestion,Medium,Delhi
+Garbage not collected in Delhi urgent,Sanitation,Suggestion,Low,Delhi
+Power cut for last 1 day in Madurai,Electricity,Request,Low,Madurai
+Water leakage issue in Salem as soon as possible,Water,Suggestion,Medium,Salem
+Road damaged in Mumbai urgent,Roads,Complaint,Medium,Mumbai
+No water supply in Velachery,Water,Complaint,Medium,Velachery
+Voltage fluctuation in T Nagar,Electricity,Suggestion,Low,T Nagar
+Dirty drinking water in Coimbatore,Water,Complaint,Medium,Coimbatore
+Road repair needed in Anna Nagar,Roads,Suggestion,Medium,Anna Nagar
+No doctor available in Coimbatore hospital urgent,Health,Request,High,Coimbatore
+No water supply in Mumbai,Water,Complaint,Medium,Mumbai
+Road damaged in Madurai,Roads,Complaint,Medium,Madurai
+Garbage not collected in Delhi,Sanitation,Complaint,Low,Delhi
+Street lights not working in Salem,Electricity,Suggestion,Low,Salem
+Ambulance delay in Mumbai urgent,Health,Suggestion,High,Mumbai
+No doctor available in Coimbatore hospital as soon as possible,Health,Complaint,High,Coimbatore
+Road damaged in Anna Nagar immediately,Roads,Suggestion,Medium,Anna Nagar
+Voltage fluctuation in Anna Nagar,Electricity,Suggestion,Low,Anna Nagar
+Water leakage issue in Anna Nagar,Water,Complaint,Medium,Anna Nagar
+No water supply in Coimbatore,Water,Suggestion,Medium,Coimbatore
+Potholes causing accidents in Velachery,Roads,Request,Low,Velachery
+Potholes causing accidents in Mumbai,Roads,Suggestion,Low,Mumbai
+Voltage fluctuation in Delhi,Electricity,Request,Low,Delhi
+No water supply in Chennai immediately,Water,Request,Medium,Chennai
+Water leakage issue in Velachery urgent,Water,Request,Medium,Velachery
+Voltage fluctuation in Madurai,Electricity,Request,Low,Madurai
+Voltage fluctuation in Anna Nagar as soon as possible,Electricity,Suggestion,Low,Anna Nagar
+Water leakage issue in Anna Nagar,Water,Request,Medium,Anna Nagar
+Street lights not working in Mumbai,Electricity,Suggestion,Low,Mumbai
+No doctor available in Madurai hospital,Health,Suggestion,High,Madurai
+Voltage fluctuation in Madurai urgent,Electricity,Complaint,Low,Madurai
+Water leakage issue in Coimbatore urgent,Water,Request,Medium,Coimbatore
+Overflowing dustbins in Delhi,Sanitation,Request,Low,Delhi
+Drainage issue in Bangalore,Sanitation,Complaint,Low,Bangalore
+Road damaged in Salem,Roads,Request,Medium,Salem
+Potholes causing accidents in Velachery urgent,Roads,Complaint,Low,Velachery
+Street lights not working in Bangalore,Electricity,Request,Low,Bangalore
+Street lights not working in Mumbai urgent,Electricity,Suggestion,Low,Mumbai
+Garbage not collected in T Nagar,Sanitation,Request,Low,T Nagar
+Voltage fluctuation in Delhi urgent,Electricity,Suggestion,Low,Delhi
+Hospital lacks facilities in Anna Nagar urgent,Health,Request,High,Anna Nagar
+Power cut for last 2 hours in Salem,Electricity,Complaint,Low,Salem
+Water leakage issue in Anna Nagar,Water,Request,Medium,Anna Nagar
+Road damaged in Mumbai,Roads,Suggestion,Medium,Mumbai
+Dirty drinking water in Salem as soon as possible,Water,Request,Medium,Salem
+Garbage not collected in Delhi as soon as possible,Sanitation,Suggestion,Low,Delhi
+No water supply in Velachery,Water,Suggestion,Medium,Velachery
+Drainage issue in Salem immediately,Sanitation,Complaint,Low,Salem
+Drainage issue in Bangalore immediately,Sanitation,Suggestion,Low,Bangalore
+Potholes causing accidents in Velachery,Roads,Request,Low,Velachery
+Garbage not collected in T Nagar immediately,Sanitation,Suggestion,Low,T Nagar
+Garbage not collected in Chennai,Sanitation,Request,Low,Chennai
+Voltage fluctuation in Mumbai immediately,Electricity,Complaint,Low,Mumbai
+Potholes causing accidents in Coimbatore immediately,Roads,Complaint,Low,Coimbatore
+No water supply in Velachery immediately,Water,Request,Medium,Velachery
+Road repair needed in Mumbai,Roads,Complaint,Medium,Mumbai
+Potholes causing accidents in Madurai as soon as possible,Roads,Complaint,Low,Madurai
+Drainage issue in Mumbai,Sanitation,Complaint,Low,Mumbai
+Garbage not collected in T Nagar as soon as possible,Sanitation,Suggestion,Low,T Nagar
+Dirty drinking water in Mumbai as soon as possible,Water,Request,Medium,Mumbai
+Hospital lacks facilities in Anna Nagar immediately,Health,Complaint,High,Anna Nagar
+Hospital lacks facilities in Mumbai,Health,Suggestion,High,Mumbai
+Water leakage issue in Chennai,Water,Suggestion,Medium,Chennai
+Overflowing dustbins in Bangalore urgent,Sanitation,Complaint,Low,Bangalore
+Street lights not working in Madurai urgent,Electricity,Complaint,Low,Madurai
+Power cut for last 2 hours in Chennai immediately,Electricity,Request,Low,Chennai
+No water supply in Mumbai urgent,Water,Request,Medium,Mumbai
+Ambulance delay in Madurai,Health,Suggestion,High,Madurai
+Road damaged in Anna Nagar,Roads,Suggestion,Medium,Anna Nagar
+No doctor available in Anna Nagar hospital,Health,Request,High,Anna Nagar
+Road repair needed in Salem immediately,Roads,Complaint,Medium,Salem
+Road repair needed in Velachery immediately,Roads,Request,Medium,Velachery
+No water supply in Chennai urgent,Water,Request,Medium,Chennai
+Voltage fluctuation in Salem immediately,Electricity,Suggestion,Low,Salem
+Street lights not working in Madurai urgent,Electricity,Suggestion,Low,Madurai
+Drainage issue in Anna Nagar,Sanitation,Suggestion,Low,Anna Nagar
+Potholes causing accidents in Velachery,Roads,Complaint,Low,Velachery
+Road damaged in Delhi,Roads,Request,Medium,Delhi
+Ambulance delay in Mumbai immediately,Health,Request,High,Mumbai
+Water leakage issue in Delhi urgent,Water,Complaint,Medium,Delhi
+Dirty drinking water in Coimbatore urgent,Water,Suggestion,Medium,Coimbatore
+No water supply in Coimbatore immediately,Water,Complaint,Medium,Coimbatore
+No doctor available in Delhi hospital as soon as possible,Health,Suggestion,High,Delhi
+Garbage not collected in T Nagar,Sanitation,Request,Low,T Nagar
+Potholes causing accidents in Velachery as soon as possible,Roads,Suggestion,Low,Velachery
+No doctor available in Mumbai hospital,Health,Request,High,Mumbai
+Hospital lacks facilities in Delhi urgent,Health,Request,High,Delhi
+Water leakage issue in Chennai,Water,Request,Medium,Chennai
+Road damaged in Delhi immediately,Roads,Request,Medium,Delhi
+Drainage issue in Salem,Sanitation,Suggestion,Low,Salem
+Hospital lacks facilities in Bangalore,Health,Suggestion,High,Bangalore
+Drainage issue in Velachery,Sanitation,Complaint,Low,Velachery
+Ambulance delay in Anna Nagar immediately,Health,Suggestion,High,Anna Nagar
+Dirty drinking water in Velachery urgent,Water,Request,Medium,Velachery
+Water leakage issue in Salem,Water,Complaint,Medium,Salem
+No water supply in Velachery,Water,Complaint,Medium,Velachery
+Power cut for last 2 hours in Salem urgent,Electricity,Request,Low,Salem
+Potholes causing accidents in Chennai,Roads,Suggestion,Low,Chennai
+Voltage fluctuation in Mumbai,Electricity,Complaint,Low,Mumbai
+Dirty drinking water in Madurai,Water,Complaint,Medium,Madurai
+Street lights not working in Salem,Electricity,Complaint,Low,Salem
+Garbage not collected in Chennai as soon as possible,Sanitation,Request,Low,Chennai
+Voltage fluctuation in Delhi,Electricity,Complaint,Low,Delhi
+Ambulance delay in Delhi,Health,Request,High,Delhi
+Dirty drinking water in Anna Nagar urgent,Water,Request,Medium,Anna Nagar
+Potholes causing accidents in Chennai as soon as possible,Roads,Request,Low,Chennai
+Potholes causing accidents in Mumbai,Roads,Complaint,Low,Mumbai
+Water leakage issue in Velachery,Water,Complaint,Medium,Velachery
+Hospital lacks facilities in Anna Nagar immediately,Health,Suggestion,High,Anna Nagar
+No water supply in Salem,Water,Complaint,Medium,Salem
+Potholes causing accidents in Madurai,Roads,Suggestion,Low,Madurai
+Dirty drinking water in Coimbatore urgent,Water,Complaint,Medium,Coimbatore
+Road repair needed in T Nagar,Roads,Complaint,Medium,T Nagar
+Power cut for last 3 days in Velachery,Electricity,Complaint,Low,Velachery
+Street lights not working in Chennai,Electricity,Complaint,Low,Chennai
+Ambulance delay in Madurai urgent,Health,Suggestion,High,Madurai
+Potholes causing accidents in Anna Nagar,Roads,Suggestion,Low,Anna Nagar
+Water leakage issue in Salem immediately,Water,Suggestion,Medium,Salem
+Potholes causing accidents in Chennai urgent,Roads,Suggestion,Low,Chennai
+Hospital lacks facilities in Chennai,Health,Suggestion,High,Chennai
+Street lights not working in Mumbai,Electricity,Suggestion,Low,Mumbai
+Hospital lacks facilities in T Nagar,Health,Suggestion,High,T Nagar
+Dirty drinking water in Chennai as soon as possible,Water,Request,Medium,Chennai
+No water supply in Chennai as soon as possible,Water,Suggestion,Medium,Chennai
+Ambulance delay in Anna Nagar immediately,Health,Complaint,High,Anna Nagar
+Dirty drinking water in Chennai,Water,Suggestion,Medium,Chennai
+Road damaged in Delhi urgent,Roads,Complaint,Medium,Delhi
+Power cut for last 1 day in Chennai immediately,Electricity,Request,Low,Chennai
+Voltage fluctuation in Madurai as soon as possible,Electricity,Request,Low,Madurai
+Power cut for last 2 hours in Bangalore,Electricity,Complaint,Low,Bangalore
+Garbage not collected in Anna Nagar,Sanitation,Complaint,Low,Anna Nagar
+No water supply in Delhi,Water,Complaint,Medium,Delhi
+No water supply in Chennai as soon as possible,Water,Complaint,Medium,Chennai
+Water leakage issue in Mumbai,Water,Suggestion,Medium,Mumbai
+Drainage issue in T Nagar as soon as possible,Sanitation,Suggestion,Low,T Nagar
+Road damaged in Anna Nagar,Roads,Complaint,Medium,Anna Nagar
+Drainage issue in T Nagar,Sanitation,Request,Low,T Nagar
+Road damaged in Coimbatore,Roads,Suggestion,Medium,Coimbatore
+Ambulance delay in Salem as soon as possible,Health,Complaint,High,Salem
+No doctor available in T Nagar hospital immediately,Health,Complaint,High,T Nagar
+Ambulance delay in Delhi,Health,Request,High,Delhi
+Power cut for last 3 days in Velachery,Electricity,Suggestion,Low,Velachery
+Power cut for last 1 day in Coimbatore immediately,Electricity,Suggestion,Low,Coimbatore
+Overflowing dustbins in Madurai,Sanitation,Request,Low,Madurai
+Potholes causing accidents in T Nagar,Roads,Complaint,Low,T Nagar
+Overflowing dustbins in Anna Nagar,Sanitation,Request,Low,Anna Nagar
+Ambulance delay in Mumbai,Health,Complaint,High,Mumbai
+Hospital lacks facilities in Coimbatore urgent,Health,Complaint,High,Coimbatore
+Dirty drinking water in Anna Nagar,Water,Complaint,Medium,Anna Nagar
+Power cut for last 1 day in Velachery immediately,Electricity,Complaint,Low,Velachery
+No doctor available in Salem hospital,Health,Complaint,High,Salem
+Ambulance delay in Bangalore immediately,Health,Complaint,High,Bangalore
+Road repair needed in Chennai,Roads,Suggestion,Medium,Chennai
+Dirty drinking water in Chennai urgent,Water,Suggestion,Medium,Chennai
+Garbage not collected in Mumbai as soon as possible,Sanitation,Request,Low,Mumbai
+Drainage issue in Delhi,Sanitation,Request,Low,Delhi
+No water supply in Coimbatore as soon as possible,Water,Complaint,Medium,Coimbatore
+Street lights not working in Anna Nagar as soon as possible,Electricity,Suggestion,Low,Anna Nagar
+Ambulance delay in Mumbai immediately,Health,Request,High,Mumbai
+Potholes causing accidents in Madurai immediately,Roads,Complaint,Low,Madurai
+Garbage not collected in Chennai urgent,Sanitation,Suggestion,Low,Chennai
+Dirty drinking water in Madurai urgent,Water,Request,Medium,Madurai
+Power cut for last 1 day in Salem,Electricity,Complaint,Low,Salem
+Drainage issue in T Nagar,Sanitation,Complaint,Low,T Nagar
+Street lights not working in Salem immediately,Electricity,Request,Low,Salem
+No doctor available in Chennai hospital immediately,Health,Suggestion,High,Chennai
+Garbage not collected in T Nagar,Sanitation,Request,Low,T Nagar
+Ambulance delay in Madurai urgent,Health,Suggestion,High,Madurai
+No water supply in Delhi immediately,Water,Request,Medium,Delhi
+Water leakage issue in Chennai as soon as possible,Water,Request,Medium,Chennai
+Water leakage issue in Bangalore immediately,Water,Suggestion,Medium,Bangalore
+Overflowing dustbins in Chennai,Sanitation,Complaint,Low,Chennai
+Road damaged in Salem,Roads,Complaint,Medium,Salem
+Potholes causing accidents in Chennai,Roads,Complaint,Low,Chennai
+Potholes causing accidents in Velachery,Roads,Suggestion,Low,Velachery
+No water supply in Delhi,Water,Suggestion,Medium,Delhi
+Voltage fluctuation in Bangalore immediately,Electricity,Complaint,Low,Bangalore
+Garbage not collected in T Nagar urgent,Sanitation,Suggestion,Low,T Nagar
+Dirty drinking water in Bangalore immediately,Water,Request,Medium,Bangalore
+Overflowing dustbins in Salem,Sanitation,Request,Low,Salem
+Ambulance delay in Coimbatore,Health,Request,High,Coimbatore
+Potholes causing accidents in Coimbatore as soon as possible,Roads,Complaint,Low,Coimbatore
+Water leakage issue in Bangalore,Water,Suggestion,Medium,Bangalore
+Street lights not working in Mumbai,Electricity,Suggestion,Low,Mumbai
+Road repair needed in Delhi urgent,Roads,Request,Medium,Delhi
+Road repair needed in Coimbatore urgent,Roads,Complaint,Medium,Coimbatore
+Street lights not working in Coimbatore,Electricity,Complaint,Low,Coimbatore
+No water supply in Coimbatore,Water,Complaint,Medium,Coimbatore
+Garbage not collected in Delhi,Sanitation,Suggestion,Low,Delhi
+Overflowing dustbins in Chennai,Sanitation,Suggestion,Low,Chennai
+Road repair needed in Velachery,Roads,Request,Medium,Velachery
+Garbage not collected in Anna Nagar urgent,Sanitation,Request,Low,Anna Nagar
+Water leakage issue in Mumbai,Water,Complaint,Medium,Mumbai
+Voltage fluctuation in Salem,Electricity,Complaint,Low,Salem
+Road repair needed in Velachery,Roads,Complaint,Medium,Velachery
+No water supply in Delhi as soon as possible,Water,Request,Medium,Delhi
+Overflowing dustbins in Bangalore,Sanitation,Complaint,Low,Bangalore
+Power cut for last 5 hours in Coimbatore urgent,Electricity,Request,Low,Coimbatore
+No water supply in Chennai urgent,Water,Request,Medium,Chennai
+Garbage not collected in Salem,Sanitation,Request,Low,Salem
+Power cut for last 3 days in Bangalore immediately,Electricity,Request,Low,Bangalore
+Overflowing dustbins in T Nagar urgent,Sanitation,Suggestion,Low,T Nagar
+No water supply in T Nagar,Water,Suggestion,Medium,T Nagar
+Overflowing dustbins in Anna Nagar immediately,Sanitation,Suggestion,Low,Anna Nagar
+Ambulance delay in Mumbai as soon as possible,Health,Request,High,Mumbai
+Ambulance delay in Chennai urgent,Health,Complaint,High,Chennai
+Hospital lacks facilities in Mumbai,Health,Complaint,High,Mumbai
+No water supply in Delhi,Water,Request,Medium,Delhi
+Water leakage issue in Mumbai,Water,Complaint,Medium,Mumbai
+Ambulance delay in Salem as soon as possible,Health,Request,High,Salem
+No water supply in Bangalore,Water,Suggestion,Medium,Bangalore
+No doctor available in Velachery hospital urgent,Health,Complaint,High,Velachery
+Hospital lacks facilities in Coimbatore urgent,Health,Suggestion,High,Coimbatore
+Road repair needed in Velachery,Roads,Complaint,Medium,Velachery
+No doctor available in T Nagar hospital immediately,Health,Request,High,T Nagar
+Power cut for last 5 hours in Velachery,Electricity,Complaint,Low,Velachery
+No water supply in Chennai,Water,Request,Medium,Chennai
+Road damaged in Velachery,Roads,Complaint,Medium,Velachery
+Ambulance delay in Mumbai,Health,Complaint,High,Mumbai
+Road repair needed in Mumbai,Roads,Suggestion,Medium,Mumbai
+Ambulance delay in Coimbatore urgent,Health,Request,High,Coimbatore
+Water leakage issue in Salem,Water,Complaint,Medium,Salem
+Drainage issue in Delhi,Sanitation,Suggestion,Low,Delhi
+Power cut for last 2 hours in Madurai,Electricity,Suggestion,Low,Madurai
+Drainage issue in Madurai,Sanitation,Request,Low,Madurai
+Power cut for last 3 days in Coimbatore,Electricity,Suggestion,Low,Coimbatore
+Drainage issue in Madurai,Sanitation,Complaint,Low,Madurai
+Road repair needed in Bangalore,Roads,Request,Medium,Bangalore
+Voltage fluctuation in Bangalore,Electricity,Suggestion,Low,Bangalore
+Voltage fluctuation in Bangalore as soon as possible,Electricity,Suggestion,Low,Bangalore
+No doctor available in T Nagar hospital,Health,Complaint,High,T Nagar
+Power cut for last 5 hours in Velachery,Electricity,Request,Low,Velachery
+Road repair needed in Velachery,Roads,Request,Medium,Velachery
+Road damaged in Salem urgent,Roads,Request,Medium,Salem
+No water supply in Coimbatore,Water,Complaint,Medium,Coimbatore
+Road repair needed in Mumbai,Roads,Request,Medium,Mumbai
+Street lights not working in T Nagar,Electricity,Complaint,Low,T Nagar
+Ambulance delay in Madurai as soon as possible,Health,Suggestion,High,Madurai
+No water supply in Madurai urgent,Water,Request,Medium,Madurai
+Hospital lacks facilities in Chennai,Health,Suggestion,High,Chennai
+Street lights not working in Madurai immediately,Electricity,Request,Low,Madurai
+Water leakage issue in Coimbatore,Water,Complaint,Medium,Coimbatore
+No water supply in Mumbai urgent,Water,Request,Medium,Mumbai
+Street lights not working in Coimbatore as soon as possible,Electricity,Suggestion,Low,Coimbatore
+Voltage fluctuation in Salem,Electricity,Suggestion,Low,Salem
+No doctor available in Velachery hospital immediately,Health,Suggestion,High,Velachery
+Hospital lacks facilities in Madurai,Health,Request,High,Madurai
+Voltage fluctuation in Madurai immediately,Electricity,Suggestion,Low,Madurai
+No doctor available in Velachery hospital,Health,Suggestion,High,Velachery
+Dirty drinking water in Velachery as soon as possible,Water,Complaint,Medium,Velachery
+Voltage fluctuation in Chennai,Electricity,Suggestion,Low,Chennai
+Drainage issue in Madurai,Sanitation,Complaint,Low,Madurai
+Road damaged in Coimbatore urgent,Roads,Suggestion,Medium,Coimbatore
+Road damaged in Delhi,Roads,Request,Medium,Delhi
+Drainage issue in Anna Nagar,Sanitation,Request,Low,Anna Nagar
+Ambulance delay in Bangalore,Health,Request,High,Bangalore
+Ambulance delay in Chennai,Health,Complaint,High,Chennai
+Hospital lacks facilities in Mumbai as soon as possible,Health,Complaint,High,Mumbai
+Overflowing dustbins in Mumbai,Sanitation,Suggestion,Low,Mumbai
+No water supply in Chennai immediately,Water,Suggestion,Medium,Chennai
+No water supply in Velachery,Water,Complaint,Medium,Velachery
+Street lights not working in T Nagar,Electricity,Complaint,Low,T Nagar
+No water supply in Delhi as soon as possible,Water,Suggestion,Medium,Delhi
+Garbage not collected in Anna Nagar immediately,Sanitation,Request,Low,Anna Nagar
+Voltage fluctuation in Delhi,Electricity,Complaint,Low,Delhi
+Drainage issue in Salem immediately,Sanitation,Suggestion,Low,Salem
+Water leakage issue in Mumbai,Water,Request,Medium,Mumbai
+Potholes causing accidents in Chennai,Roads,Request,Low,Chennai
+Voltage fluctuation in Velachery immediately,Electricity,Suggestion,Low,Velachery
+Road damaged in Chennai urgent,Roads,Suggestion,Medium,Chennai
+Hospital lacks facilities in Mumbai urgent,Health,Suggestion,High,Mumbai
+Dirty drinking water in Madurai immediately,Water,Suggestion,Medium,Madurai
+Hospital lacks facilities in Mumbai,Health,Complaint,High,Mumbai
+Power cut for last 5 hours in Mumbai,Electricity,Request,Low,Mumbai
+Street lights not working in Bangalore as soon as possible,Electricity,Suggestion,Low,Bangalore
+Road repair needed in Mumbai urgent,Roads,Suggestion,Medium,Mumbai
+Overflowing dustbins in Coimbatore,Sanitation,Complaint,Low,Coimbatore
+Road repair needed in T Nagar as soon as possible,Roads,Suggestion,Medium,T Nagar
+Voltage fluctuation in Bangalore,Electricity,Suggestion,Low,Bangalore
+Garbage not collected in T Nagar,Sanitation,Request,Low,T Nagar
+Water leakage issue in Delhi urgent,Water,Request,Medium,Delhi
+Voltage fluctuation in Chennai immediately,Electricity,Complaint,Low,Chennai
+Ambulance delay in T Nagar,Health,Request,High,T Nagar
+Water leakage issue in Salem as soon as possible,Water,Request,Medium,Salem
+Street lights not working in Bangalore,Electricity,Complaint,Low,Bangalore
+Drainage issue in Coimbatore,Sanitation,Complaint,Low,Coimbatore
+Road repair needed in Madurai as soon as possible,Roads,Request,Medium,Madurai
+Garbage not collected in T Nagar,Sanitation,Request,Low,T Nagar
+Road damaged in Delhi immediately,Roads,Suggestion,Medium,Delhi
+Street lights not working in Bangalore,Electricity,Suggestion,Low,Bangalore
+Overflowing dustbins in Anna Nagar,Sanitation,Request,Low,Anna Nagar
+No water supply in Madurai,Water,Suggestion,Medium,Madurai
+Hospital lacks facilities in Delhi,Health,Request,High,Delhi
+Road repair needed in Velachery,Roads,Request,Medium,Velachery
+Hospital lacks facilities in T Nagar,Health,Request,High,T Nagar
+Hospital lacks facilities in Coimbatore,Health,Suggestion,High,Coimbatore
+Ambulance delay in Madurai,Health,Suggestion,High,Madurai
+Dirty drinking water in Chennai,Water,Suggestion,Medium,Chennai
+Drainage issue in Anna Nagar,Sanitation,Request,Low,Anna Nagar
+Dirty drinking water in Bangalore,Water,Request,Medium,Bangalore
+Potholes causing accidents in Madurai,Roads,Suggestion,Low,Madurai
+No doctor available in Bangalore hospital immediately,Health,Request,High,Bangalore
+Dirty drinking water in Anna Nagar urgent,Water,Complaint,Medium,Anna Nagar
+Potholes causing accidents in Velachery as soon as possible,Roads,Complaint,Low,Velachery
+Garbage not collected in Bangalore urgent,Sanitation,Complaint,Low,Bangalore
+Hospital lacks facilities in Velachery,Health,Complaint,High,Velachery
+Hospital lacks facilities in Anna Nagar urgent,Health,Request,High,Anna Nagar
+Drainage issue in Coimbatore urgent,Sanitation,Complaint,Low,Coimbatore
+Power cut for last 2 hours in Delhi,Electricity,Complaint,Low,Delhi
+Ambulance delay in T Nagar,Health,Suggestion,High,T Nagar
+Road damaged in Velachery,Roads,Complaint,Medium,Velachery
+Street lights not working in T Nagar,Electricity,Suggestion,Low,T Nagar
+Potholes causing accidents in Coimbatore,Roads,Complaint,Low,Coimbatore
+Power cut for last 2 hours in Madurai as soon as possible,Electricity,Request,Low,Madurai
+Drainage issue in Anna Nagar as soon as possible,Sanitation,Complaint,Low,Anna Nagar
+Overflowing dustbins in Delhi immediately,Sanitation,Complaint,Low,Delhi
+Road damaged in T Nagar as soon as possible,Roads,Request,Medium,T Nagar
+Overflowing dustbins in Salem urgent,Sanitation,Request,Low,Salem
+Garbage not collected in Anna Nagar,Sanitation,Request,Low,Anna Nagar
+Voltage fluctuation in Bangalore as soon as possible,Electricity,Suggestion,Low,Bangalore
+Garbage not collected in Bangalore urgent,Sanitation,Request,Low,Bangalore
+No water supply in Madurai as soon as possible,Water,Suggestion,Medium,Madurai
+Ambulance delay in Coimbatore,Health,Complaint,High,Coimbatore
+Drainage issue in T Nagar urgent,Sanitation,Suggestion,Low,T Nagar
+Drainage issue in Chennai as soon as possible,Sanitation,Complaint,Low,Chennai
+Potholes causing accidents in Bangalore,Roads,Complaint,Low,Bangalore
+No water supply in Chennai,Water,Complaint,Medium,Chennai
+Garbage not collected in Bangalore,Sanitation,Request,Low,Bangalore
+No doctor available in Anna Nagar hospital,Health,Suggestion,High,Anna Nagar
+Voltage fluctuation in Mumbai urgent,Electricity,Complaint,Low,Mumbai
+Street lights not working in Madurai,Electricity,Complaint,Low,Madurai
+No doctor available in Madurai hospital,Health,Request,High,Madurai
+Overflowing dustbins in Coimbatore,Sanitation,Suggestion,Low,Coimbatore
+Potholes causing accidents in Delhi urgent,Roads,Complaint,Low,Delhi
+Power cut for last 2 hours in Salem immediately,Electricity,Suggestion,Low,Salem
+Street lights not working in Coimbatore immediately,Electricity,Suggestion,Low,Coimbatore
+Power cut for last 1 day in Bangalore,Electricity,Suggestion,Low,Bangalore
+Voltage fluctuation in Chennai,Electricity,Complaint,Low,Chennai
+Road repair needed in Mumbai,Roads,Request,Medium,Mumbai
+Garbage not collected in Velachery as soon as possible,Sanitation,Request,Low,Velachery
+Garbage not collected in Madurai immediately,Sanitation,Suggestion,Low,Madurai
+Street lights not working in Velachery,Electricity,Request,Low,Velachery
+Drainage issue in Salem,Sanitation,Request,Low,Salem
+Dirty drinking water in T Nagar as soon as possible,Water,Suggestion,Medium,T Nagar
+Power cut for last 2 hours in Velachery urgent,Electricity,Request,Low,Velachery
+No doctor available in T Nagar hospital as soon as possible,Health,Suggestion,High,T Nagar
+Ambulance delay in Mumbai as soon as possible,Health,Suggestion,High,Mumbai
+No doctor available in Coimbatore hospital as soon as possible,Health,Request,High,Coimbatore
+Road repair needed in Anna Nagar,Roads,Request,Medium,Anna Nagar
+Water leakage issue in Bangalore,Water,Request,Medium,Bangalore
+Water leakage issue in Mumbai urgent,Water,Suggestion,Medium,Mumbai
+Water leakage issue in Delhi as soon as possible,Water,Request,Medium,Delhi
+Potholes causing accidents in Velachery,Roads,Request,Low,Velachery
+Voltage fluctuation in Madurai,Electricity,Request,Low,Madurai
+Road repair needed in Madurai urgent,Roads,Complaint,Medium,Madurai
+Garbage not collected in Madurai,Sanitation,Suggestion,Low,Madurai
+Overflowing dustbins in Coimbatore,Sanitation,Complaint,Low,Coimbatore
+No water supply in Delhi as soon as possible,Water,Suggestion,Medium,Delhi
+Dirty drinking water in Salem immediately,Water,Request,Medium,Salem
+Road repair needed in Bangalore as soon as possible,Roads,Suggestion,Medium,Bangalore
+Drainage issue in Delhi,Sanitation,Complaint,Low,Delhi
+Road damaged in Mumbai,Roads,Request,Medium,Mumbai
+Power cut for last 3 days in Coimbatore as soon as possible,Electricity,Suggestion,Low,Coimbatore
+Garbage not collected in Salem,Sanitation,Complaint,Low,Salem
+Drainage issue in Velachery immediately,Sanitation,Request,Low,Velachery
+Overflowing dustbins in Madurai,Sanitation,Suggestion,Low,Madurai
+Road repair needed in Madurai,Roads,Complaint,Medium,Madurai
+Ambulance delay in Chennai as soon as possible,Health,Complaint,High,Chennai
+Road repair needed in T Nagar,Roads,Suggestion,Medium,T Nagar
+No doctor available in Chennai hospital,Health,Suggestion,High,Chennai
+Overflowing dustbins in Velachery immediately,Sanitation,Suggestion,Low,Velachery
+Ambulance delay in Salem,Health,Request,High,Salem
+Overflowing dustbins in Delhi,Sanitation,Request,Low,Delhi
+Garbage not collected in Velachery as soon as possible,Sanitation,Complaint,Low,Velachery
+Water leakage issue in Salem,Water,Complaint,Medium,Salem
+Power cut for last 3 days in Anna Nagar,Electricity,Request,Low,Anna Nagar
+Street lights not working in Salem,Electricity,Suggestion,Low,Salem
+Street lights not working in T Nagar immediately,Electricity,Request,Low,T Nagar
+Voltage fluctuation in Anna Nagar urgent,Electricity,Request,Low,Anna Nagar
+No water supply in Bangalore as soon as possible,Water,Suggestion,Medium,Bangalore
+Road damaged in T Nagar urgent,Roads,Request,Medium,T Nagar
+Overflowing dustbins in Mumbai urgent,Sanitation,Suggestion,Low,Mumbai
+Road repair needed in Salem immediately,Roads,Request,Medium,Salem
+Voltage fluctuation in Chennai immediately,Electricity,Complaint,Low,Chennai
+Potholes causing accidents in Bangalore as soon as possible,Roads,Complaint,Low,Bangalore
+No water supply in Bangalore urgent,Water,Complaint,Medium,Bangalore
+Voltage fluctuation in Delhi urgent,Electricity,Suggestion,Low,Delhi
+No water supply in Coimbatore,Water,Request,Medium,Coimbatore
+Voltage fluctuation in Chennai,Electricity,Complaint,Low,Chennai
+Voltage fluctuation in T Nagar,Electricity,Complaint,Low,T Nagar
+Road repair needed in Velachery as soon as possible,Roads,Complaint,Medium,Velachery
+Garbage not collected in Mumbai urgent,Sanitation,Request,Low,Mumbai
+No doctor available in Bangalore hospital,Health,Suggestion,High,Bangalore
+Potholes causing accidents in Mumbai urgent,Roads,Request,Low,Mumbai
+Dirty drinking water in T Nagar,Water,Request,Medium,T Nagar
+Potholes causing accidents in Anna Nagar immediately,Roads,Request,Low,Anna Nagar
+Garbage not collected in Bangalore,Sanitation,Suggestion,Low,Bangalore
+No doctor available in Mumbai hospital,Health,Request,High,Mumbai
+Dirty drinking water in Anna Nagar,Water,Request,Medium,Anna Nagar
+Hospital lacks facilities in Mumbai,Health,Request,High,Mumbai
+Garbage not collected in Mumbai,Sanitation,Request,Low,Mumbai
+Garbage not collected in Salem,Sanitation,Complaint,Low,Salem
+Ambulance delay in Delhi immediately,Health,Complaint,High,Delhi
+Overflowing dustbins in Bangalore,Sanitation,Request,Low,Bangalore
+Road repair needed in Mumbai as soon as possible,Roads,Complaint,Medium,Mumbai
+No doctor available in Delhi hospital urgent,Health,Request,High,Delhi
+Road damaged in Velachery as soon as possible,Roads,Suggestion,Medium,Velachery
+Drainage issue in Chennai as soon as possible,Sanitation,Complaint,Low,Chennai
